@@ -1,0 +1,24 @@
+{
+  "id": "flute-gentle-articulation",
+  "instrument": "flute",
+  "unit": "flute-making-music",
+  "track": "tone",
+  "title_key": "lesson-flute-gentle-articulation-title",
+  "body_key": "lesson-flute-gentle-articulation-body",
+  "prerequisites": [
+    "flute-five-note-scale",
+    "flute-first-pulse"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 64,
+      "beats_per_bar": 4
+    }
+  ]
+}

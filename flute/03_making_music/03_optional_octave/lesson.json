@@ -1,0 +1,24 @@
+{
+  "id": "flute-first-octave",
+  "instrument": "flute",
+  "unit": "flute-making-music",
+  "track": "tone",
+  "title_key": "lesson-flute-first-octave-title",
+  "body_key": "lesson-flute-first-octave-body",
+  "prerequisites": [
+    "flute-first-melody"
+  ],
+  "optional": true,
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4
+    }
+  ]
+}

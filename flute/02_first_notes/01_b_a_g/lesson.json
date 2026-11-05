@@ -1,0 +1,23 @@
+{
+  "id": "flute-b-a-g",
+  "instrument": "flute",
+  "unit": "flute-first-notes",
+  "track": "navigation",
+  "title_key": "lesson-flute-b-a-g-title",
+  "body_key": "lesson-flute-b-a-g-body",
+  "prerequisites": [
+    "flute-breath-rests"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4
+    }
+  ]
+}

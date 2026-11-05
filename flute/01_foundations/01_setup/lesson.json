@@ -1,0 +1,9 @@
+{
+  "id": "flute-setup",
+  "instrument": "flute",
+  "unit": "flute-foundations",
+  "track": "tone",
+  "title_key": "lesson-flute-setup-title",
+  "body_key": "lesson-flute-setup-body",
+  "prerequisites": []
+}

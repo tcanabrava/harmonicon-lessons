@@ -1,0 +1,23 @@
+{
+  "id": "flute-first-tone",
+  "instrument": "flute",
+  "unit": "flute-foundations",
+  "track": "tone",
+  "title_key": "lesson-flute-first-tone-title",
+  "body_key": "lesson-flute-first-tone-body",
+  "prerequisites": [
+    "flute-setup"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.6
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4
+    }
+  ]
+}

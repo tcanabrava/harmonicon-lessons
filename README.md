@@ -1,7 +1,8 @@
 # Harmonicon lessons
 
 The lesson curriculum for [Harmonicon](https://github.com/tcanabrava/harmonicon),
-a rhythm game you play with a real harmonica. The game downloads this
+a rhythm game you play with a real instrument. Choose the instrument in
+Play → Lessons before its lesson paths are loaded. The game downloads this
 repository on first start (only the latest commit) and offers to update it
 from its Options page whenever there are new commits.
 
@@ -13,11 +14,11 @@ out like this one can be added to the game from Options.
 
 ```
 pack.json                       what this is and which game it needs
-locales/<lang>.ftl              names shared across lessons: units, tracks
-<unit>/<lesson>/lesson.json     one lesson (schema: assets/lesson_schema.dtd.json
+<instrument>/locales/<lang>.ftl names shared within one instrument: units, tracks
+<instrument>/<unit>/<lesson>/lesson.json     one lesson (schema: assets/lesson_schema.dtd.json
                                 in the game repository)
-<unit>/<lesson>/locales/<lang>.ftl   that lesson's text
-<unit>/<lesson>/song/*.harpchart     its drill, if it has one
+<instrument>/<unit>/<lesson>/locales/<lang>.ftl   that lesson's text
+<instrument>/<unit>/<lesson>/song/*.harpchart     its drill, if it has one
 scripts/                        tools that generate some of the charts
 ```
 
@@ -25,12 +26,44 @@ The `01_`/`02_` prefixes on unit and lesson folders are the curriculum order.
 A lesson's `id` is how the game records progress and how other lessons name it
 as a prerequisite, so an id that has shipped must never change.
 
+## Instruments and progress
+
+The top-level curriculum folders are `harmonica/`, `guitar/`, `piano/` and
+`flute/`. A lesson declares the matching `"instrument"` in its manifest.
+The game reads only the selected instrument’s lesson manifests and text.
+Guitar and piano do not have courses in this pack yet.
+
+The harmonica curriculum keeps every existing lesson id and prerequisite.
+Moving its files under `harmonica/` does not reset progress. IDs must remain
+unique throughout the pack, and prerequisites must stay within one instrument.
+Old, unscoped harmonica packs remain supported by the game.
+
+## Flute: first steps
+
+The concert-flute course has three units, ten lessons and nine original,
+short playable exercises. It fits C-foot and B-foot flutes. Start with setup,
+a steady B4, breathing and pulse; connect B4–A4–G4, add C5 and D5, and then
+play a five-note fragment and a short melody. The E4/E5 octave exploration
+is an elective after the main path, not a requirement for finishing it.
+
+Pitch and timing are scored. Posture, breathing comfort, choice of fingering
+and articulation quality are listening, self-assessment and teacher checks.
+The course does not claim that passing an exercise certifies those skills.
+Texts are supplied in English, Spanish and Brazilian Portuguese.
+
+Teaching references consulted for physical setup, airflow and articulation:
+[Yamaha’s flute guide](https://www.yamaha.com/en/musical_instrument_guide/flute/play/)
+and [first-year flute guidance](https://hub.yamaha.com/music-educators/instruments/winds-instruments/first-year-flutes-success/).
+Fingering diagrams use Harmonicon’s existing table, sourced from
+[The Woodwind Fingering Guide](https://www.wfg.woodwind.org/flute/).
+All lesson prose and musical exercises added here are original, under MIT.
+
 ## Translations
 
 Text is [Fluent](https://projectfluent.org/). `lesson.json` holds message
 *keys* (`title_key`, `body_key`, a widget's `title_key`), defined in the
 `locales/` folder beside the lesson; unit and track names
-(`lesson-unit-<unit>`, `lesson-track-<track>`) are defined at the root.
+(`lesson-unit-<unit>`, `lesson-track-<track>`) are defined in that instrument’s `locales/` folder.
 `en-US` is required everywhere, since it is what a player whose language is
 missing falls back to, and every other language must define every key `en-US`
 does. Prefix a lesson's keys with its id so they cannot collide with another

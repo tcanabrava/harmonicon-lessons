@@ -1,0 +1,262 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Beginner concert flute exercise: Five notes up and down. Pitch and timing assessment; technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "Five notes up and down",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 64,
+    "key": "G",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 64
+      }
+    ]
+  },
+  "instrument": {
+    "type": "flute",
+    "foot": "c"
+  },
+  "track": [
+    {
+      "id": "flute-five-note-scale-1",
+      "tick": 0,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "flute-five-note-scale-2",
+      "tick": 480,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-3",
+      "tick": 960,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-4",
+      "tick": 1440,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C5"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-5",
+      "tick": 1920,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D5"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-6",
+      "tick": 3840,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D5"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "flute-five-note-scale-7",
+      "tick": 4320,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C5"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-8",
+      "tick": 4800,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-9",
+      "tick": 5280,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-10",
+      "tick": 5760,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-11",
+      "tick": 7680,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "flute-five-note-scale-12",
+      "tick": 8160,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-13",
+      "tick": 8640,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-14",
+      "tick": 9120,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C5"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-15",
+      "tick": 9600,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D5"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-16",
+      "tick": 11520,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D5"
+        }
+      ],
+      "phrase": "Phrase 4"
+    },
+    {
+      "id": "flute-five-note-scale-17",
+      "tick": 12000,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C5"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-18",
+      "tick": 12480,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-19",
+      "tick": 12960,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-five-note-scale-20",
+      "tick": 13440,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

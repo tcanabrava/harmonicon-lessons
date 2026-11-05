@@ -1,0 +1,23 @@
+{
+  "id": "flute-c-and-d",
+  "instrument": "flute",
+  "unit": "flute-first-notes",
+  "track": "navigation",
+  "title_key": "lesson-flute-c-and-d-title",
+  "body_key": "lesson-flute-c-and-d-body",
+  "prerequisites": [
+    "flute-b-a-g"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4
+    }
+  ]
+}

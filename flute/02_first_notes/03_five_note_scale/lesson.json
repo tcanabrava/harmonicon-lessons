@@ -1,0 +1,23 @@
+{
+  "id": "flute-five-note-scale",
+  "instrument": "flute",
+  "unit": "flute-first-notes",
+  "track": "scales",
+  "title_key": "lesson-flute-five-note-scale-title",
+  "body_key": "lesson-flute-five-note-scale-body",
+  "prerequisites": [
+    "flute-c-and-d"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 64,
+      "beats_per_bar": 4
+    }
+  ]
+}

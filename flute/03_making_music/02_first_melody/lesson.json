@@ -1,0 +1,23 @@
+{
+  "id": "flute-first-melody",
+  "instrument": "flute",
+  "unit": "flute-making-music",
+  "track": "navigation",
+  "title_key": "lesson-flute-first-melody-title",
+  "body_key": "lesson-flute-first-melody-body",
+  "prerequisites": [
+    "flute-gentle-articulation"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 68,
+      "beats_per_bar": 4
+    }
+  ]
+}
