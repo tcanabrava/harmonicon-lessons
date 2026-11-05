@@ -1,0 +1,24 @@
+{
+  "id": "piano-counted-rests",
+  "instrument": "piano",
+  "unit": "piano-left-hand",
+  "track": "time",
+  "title_key": "lesson-piano-counted-rests-title",
+  "body_key": "lesson-piano-counted-rests-body",
+  "prerequisites": [
+    "piano-hands-answer"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

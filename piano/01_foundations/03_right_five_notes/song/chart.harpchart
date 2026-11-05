@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Piano lesson: Right hand: five neighbours. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "Right hand: five neighbours",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 64,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 64
+      }
+    ]
+  },
+  "instrument": {
+    "type": "piano",
+    "keys": 88
+  },
+  "track": [
+    {
+      "id": "piano-right-five-notes-1",
+      "tick": 0,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C4"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "piano-right-five-notes-2",
+      "tick": 960,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D4"
+        }
+      ]
+    },
+    {
+      "id": "piano-right-five-notes-3",
+      "tick": 1920,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4"
+        }
+      ]
+    },
+    {
+      "id": "piano-right-five-notes-4",
+      "tick": 2880,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "F4"
+        }
+      ]
+    },
+    {
+      "id": "piano-right-five-notes-5",
+      "tick": 3840,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "piano-right-five-notes-6",
+      "tick": 5760,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "piano-right-five-notes-7",
+      "tick": 6720,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "F4"
+        }
+      ]
+    },
+    {
+      "id": "piano-right-five-notes-8",
+      "tick": 7680,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4"
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "piano-right-five-notes-9",
+      "tick": 8640,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D4"
+        }
+      ]
+    },
+    {
+      "id": "piano-right-five-notes-10",
+      "tick": 9600,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C4"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

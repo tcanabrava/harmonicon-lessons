@@ -1,0 +1,24 @@
+{
+  "id": "piano-left-five-notes",
+  "instrument": "piano",
+  "unit": "piano-left-hand",
+  "track": "navigation",
+  "title_key": "lesson-piano-left-five-notes-title",
+  "body_key": "lesson-piano-left-five-notes-body",
+  "prerequisites": [
+    "piano-right-five-notes"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "piano-middle-c",
+  "instrument": "piano",
+  "unit": "piano-foundations",
+  "track": "navigation",
+  "title_key": "lesson-piano-middle-c-title",
+  "body_key": "lesson-piano-middle-c-body",
+  "prerequisites": [
+    "piano-setup"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

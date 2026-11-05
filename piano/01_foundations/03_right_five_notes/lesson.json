@@ -1,0 +1,24 @@
+{
+  "id": "piano-right-five-notes",
+  "instrument": "piano",
+  "unit": "piano-foundations",
+  "track": "navigation",
+  "title_key": "lesson-piano-right-five-notes-title",
+  "body_key": "lesson-piano-right-five-notes-body",
+  "prerequisites": [
+    "piano-middle-c"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 64,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

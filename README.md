@@ -31,7 +31,7 @@ as a prerequisite, so an id that has shipped must never change.
 The top-level curriculum folders are `harmonica/`, `guitar/`, `piano/` and
 `flute/`. A lesson declares the matching `"instrument"` in its manifest.
 The game reads only the selected instrument’s lesson manifests and text.
-Guitar and piano do not have courses in this pack yet.
+Guitar does not have a course in this pack yet.
 
 The harmonica curriculum keeps every existing lesson id and prerequisite.
 Moving its files under `harmonica/` does not reset progress. IDs must remain
@@ -59,6 +59,21 @@ and [first-year flute guidance](https://hub.yamaha.com/music-educators/instrumen
 Fingering diagrams use Harmonicon’s existing table, sourced from
 [The Woodwind Fingering Guide](https://www.wfg.woodwind.org/flute/).
 All lesson prose and musical exercises added here are original, under MIT.
+
+## Piano: first steps
+
+The piano course has three units, nine lessons and eight original playable
+exercises. It starts with keyboard orientation and right-hand C4–G4, adds
+left-hand C3–G3 in bass clef, and develops alternating hands, rests and a
+short two-hand piece. The optional C-major chord follows the main path.
+Every exercise fits a keyboard covering C3–G4. Simultaneous-note exercises
+need FFT or NMF chord detection, which their instructions explain.
+
+The score checks sounding pitches and timing. It does not identify which
+hand or fingers were used, nor certify posture or articulation. Instructional
+text is provided in English, Spanish and Brazilian Portuguese. Physical
+setup references: [Yamaha’s piano guide](https://www.yamaha.com/en/musical_instrument_guide/piano/play/play002.html).
+The exercises and lesson prose are original, under MIT.
 
 ## Translations
 

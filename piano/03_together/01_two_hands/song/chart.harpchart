@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Piano lesson: Two hands, one entrance. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "Two hands, one entrance",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 56,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 56
+      }
+    ]
+  },
+  "instrument": {
+    "type": "piano",
+    "keys": 88
+  },
+  "track": [
+    {
+      "id": "piano-two-hands-1",
+      "tick": 0,
+      "duration": 2.142857142857143,
+      "play_mode": "chord",
+      "events": [
+        {
+          "note": "C3"
+        },
+        {
+          "note": "C4"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "piano-two-hands-2",
+      "tick": 1920,
+      "duration": 2.142857142857143,
+      "play_mode": "chord",
+      "events": [
+        {
+          "note": "C3"
+        },
+        {
+          "note": "C4"
+        }
+      ]
+    },
+    {
+      "id": "piano-two-hands-3",
+      "tick": 3840,
+      "duration": 2.142857142857143,
+      "play_mode": "chord",
+      "events": [
+        {
+          "note": "C3"
+        },
+        {
+          "note": "C4"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "piano-two-hands-4",
+      "tick": 5760,
+      "duration": 2.142857142857143,
+      "play_mode": "chord",
+      "events": [
+        {
+          "note": "G3"
+        },
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "piano-two-hands-5",
+      "tick": 7680,
+      "duration": 2.142857142857143,
+      "play_mode": "chord",
+      "events": [
+        {
+          "note": "G3"
+        },
+        {
+          "note": "G4"
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "piano-two-hands-6",
+      "tick": 9600,
+      "duration": 2.142857142857143,
+      "play_mode": "chord",
+      "events": [
+        {
+          "note": "G3"
+        },
+        {
+          "note": "G4"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

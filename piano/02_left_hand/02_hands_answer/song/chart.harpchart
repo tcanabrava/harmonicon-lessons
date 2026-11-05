@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Piano lesson: One hand answers the other. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "One hand answers the other",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 60,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 60
+      }
+    ]
+  },
+  "instrument": {
+    "type": "piano",
+    "keys": 88
+  },
+  "track": [
+    {
+      "id": "piano-hands-answer-1",
+      "tick": 0,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C4"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "piano-hands-answer-2",
+      "tick": 480,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D4"
+        }
+      ]
+    },
+    {
+      "id": "piano-hands-answer-3",
+      "tick": 960,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4"
+        }
+      ]
+    },
+    {
+      "id": "piano-hands-answer-4",
+      "tick": 3840,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E3"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "piano-hands-answer-5",
+      "tick": 4320,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D3"
+        }
+      ]
+    },
+    {
+      "id": "piano-hands-answer-6",
+      "tick": 4800,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C3"
+        }
+      ]
+    },
+    {
+      "id": "piano-hands-answer-7",
+      "tick": 7680,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C4"
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "piano-hands-answer-8",
+      "tick": 8160,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D4"
+        }
+      ]
+    },
+    {
+      "id": "piano-hands-answer-9",
+      "tick": 8640,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4"
+        }
+      ]
+    },
+    {
+      "id": "piano-hands-answer-10",
+      "tick": 11520,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E3"
+        }
+      ],
+      "phrase": "Phrase 4"
+    },
+    {
+      "id": "piano-hands-answer-11",
+      "tick": 12000,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D3"
+        }
+      ]
+    },
+    {
+      "id": "piano-hands-answer-12",
+      "tick": 12480,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C3"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

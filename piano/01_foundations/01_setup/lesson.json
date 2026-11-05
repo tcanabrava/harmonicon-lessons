@@ -1,0 +1,9 @@
+{
+  "id": "piano-setup",
+  "instrument": "piano",
+  "unit": "piano-foundations",
+  "track": "theory",
+  "title_key": "lesson-piano-setup-title",
+  "body_key": "lesson-piano-setup-body",
+  "prerequisites": []
+}

@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Piano lesson: Left hand: read the bass staff. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "Left hand: read the bass staff",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 60,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 60
+      }
+    ]
+  },
+  "instrument": {
+    "type": "piano",
+    "keys": 88
+  },
+  "track": [
+    {
+      "id": "piano-left-five-notes-1",
+      "tick": 0,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C3"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "piano-left-five-notes-2",
+      "tick": 960,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D3"
+        }
+      ]
+    },
+    {
+      "id": "piano-left-five-notes-3",
+      "tick": 1920,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E3"
+        }
+      ]
+    },
+    {
+      "id": "piano-left-five-notes-4",
+      "tick": 2880,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "F3"
+        }
+      ]
+    },
+    {
+      "id": "piano-left-five-notes-5",
+      "tick": 3840,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G3"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "piano-left-five-notes-6",
+      "tick": 5760,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G3"
+        }
+      ]
+    },
+    {
+      "id": "piano-left-five-notes-7",
+      "tick": 6720,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "F3"
+        }
+      ]
+    },
+    {
+      "id": "piano-left-five-notes-8",
+      "tick": 7680,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E3"
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "piano-left-five-notes-9",
+      "tick": 8640,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D3"
+        }
+      ]
+    },
+    {
+      "id": "piano-left-five-notes-10",
+      "tick": 9600,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C3"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

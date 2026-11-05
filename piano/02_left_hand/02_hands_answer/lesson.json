@@ -1,0 +1,24 @@
+{
+  "id": "piano-hands-answer",
+  "instrument": "piano",
+  "unit": "piano-left-hand",
+  "track": "navigation",
+  "title_key": "lesson-piano-hands-answer-title",
+  "body_key": "lesson-piano-hands-answer-body",
+  "prerequisites": [
+    "piano-left-five-notes"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}
