@@ -1,0 +1,24 @@
+{
+  "id": "guitar-counted-rests",
+  "instrument": "guitar",
+  "unit": "guitar-making-music",
+  "track": "time",
+  "title_key": "lesson-guitar-counted-rests-title",
+  "body_key": "lesson-guitar-counted-rests-body",
+  "prerequisites": [
+    "guitar-two-string-melody"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "kind": "lessons",
   "id": "harmonicon-lessons",
   "name": "Harmonicon lessons",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "requires": {
     "harmonicon": ">=0.0.15",
     "lesson_format": 2

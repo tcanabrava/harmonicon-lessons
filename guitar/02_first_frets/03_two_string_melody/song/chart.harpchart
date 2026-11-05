@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Guitar lesson: A melody across two strings. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "A melody across two strings",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 64,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 64
+      }
+    ]
+  },
+  "instrument": {
+    "type": "guitar",
+    "strings": [
+      "E4",
+      "B3",
+      "G3",
+      "D3",
+      "A2",
+      "E2"
+    ],
+    "frets": 22,
+    "capo": 0,
+    "body": "acoustic"
+  },
+  "track": [
+    {
+      "id": "guitar-two-string-melody-1",
+      "tick": 0,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4",
+          "position": {
+            "string": 1,
+            "fret": 0
+          }
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "guitar-two-string-melody-2",
+      "tick": 480,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "F4",
+          "position": {
+            "string": 1,
+            "fret": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-3",
+      "tick": 960,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4",
+          "position": {
+            "string": 1,
+            "fret": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-4",
+      "tick": 1920,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4",
+          "position": {
+            "string": 1,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-5",
+      "tick": 2400,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D4",
+          "position": {
+            "string": 2,
+            "fret": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-6",
+      "tick": 2880,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C4",
+          "position": {
+            "string": 2,
+            "fret": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-7",
+      "tick": 3360,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B3",
+          "position": {
+            "string": 2,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-8",
+      "tick": 5760,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4",
+          "position": {
+            "string": 1,
+            "fret": 0
+          }
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "guitar-two-string-melody-9",
+      "tick": 6240,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "F4",
+          "position": {
+            "string": 1,
+            "fret": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-10",
+      "tick": 6720,
+      "duration": 1.875,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4",
+          "position": {
+            "string": 1,
+            "fret": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-11",
+      "tick": 7680,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4",
+          "position": {
+            "string": 1,
+            "fret": 0
+          }
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "guitar-two-string-melody-12",
+      "tick": 8160,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "D4",
+          "position": {
+            "string": 2,
+            "fret": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-13",
+      "tick": 8640,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "C4",
+          "position": {
+            "string": 2,
+            "fret": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-two-string-melody-14",
+      "tick": 9120,
+      "duration": 0.9375,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B3",
+          "position": {
+            "string": 2,
+            "fret": 0
+          }
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

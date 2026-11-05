@@ -31,7 +31,7 @@ as a prerequisite, so an id that has shipped must never change.
 The top-level curriculum folders are `harmonica/`, `guitar/`, `piano/` and
 `flute/`. A lesson declares the matching `"instrument"` in its manifest.
 The game reads only the selected instrument’s lesson manifests and text.
-Guitar does not have a course in this pack yet.
+The pack includes harmonica, flute, piano and guitar courses.
 
 The harmonica curriculum keeps every existing lesson id and prerequisite.
 Moving its files under `harmonica/` does not reset progress. IDs must remain
@@ -74,6 +74,23 @@ hand or fingers were used, nor certify posture or articulation. Instructional
 text is provided in English, Spanish and Brazilian Portuguese. Physical
 setup references: [Yamaha’s piano guide](https://www.yamaha.com/en/musical_instrument_guide/piano/play/play002.html).
 The exercises and lesson prose are original, under MIT.
+
+## Guitar: first steps
+
+The guitar course has three units, ten lessons and nine original playable
+exercises for a six-string guitar in standard E–A–D–G–B–E tuning without a
+capo. It maps all six open strings, introduces frets 1 and 3 on strings 1
+and 2, and develops a two-string melody, counted rests and an E-minor
+arpeggio. A simultaneous Em strum is an elective after the main path.
+
+Charts carry explicit string/fret positions and sounding pitches. Scoring
+checks pitch and timing; the learner and teacher check the chosen string,
+finger placement, unwanted strings and strum direction. The optional chord
+requires FFT or NMF chord detection. All text is in English, Spanish and
+Brazilian Portuguese. Playing references:
+[Yamaha’s guitar guide](https://www.yamaha.com/en/musical_instrument_guide/acoustic_guitar/play/play003.html)
+and [guitar examples](https://www.yamaha.com/en/musical_instrument_guide/acoustic_guitar/play/).
+All new prose and exercises are original, under MIT.
 
 ## Translations
 

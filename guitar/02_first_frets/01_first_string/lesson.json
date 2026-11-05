@@ -1,0 +1,24 @@
+{
+  "id": "guitar-first-string-frets",
+  "instrument": "guitar",
+  "unit": "guitar-first-frets",
+  "track": "navigation",
+  "title_key": "lesson-guitar-first-string-frets-title",
+  "body_key": "lesson-guitar-first-string-frets-body",
+  "prerequisites": [
+    "guitar-open-lower-strings"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "guitar-two-string-melody",
+  "instrument": "guitar",
+  "unit": "guitar-first-frets",
+  "track": "navigation",
+  "title_key": "lesson-guitar-two-string-melody-title",
+  "body_key": "lesson-guitar-two-string-melody-body",
+  "prerequisites": [
+    "guitar-second-string-frets"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 64,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

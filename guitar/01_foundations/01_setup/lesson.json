@@ -1,0 +1,9 @@
+{
+  "id": "guitar-setup",
+  "instrument": "guitar",
+  "unit": "guitar-foundations",
+  "track": "theory",
+  "title_key": "lesson-guitar-setup-title",
+  "body_key": "lesson-guitar-setup-body",
+  "prerequisites": []
+}

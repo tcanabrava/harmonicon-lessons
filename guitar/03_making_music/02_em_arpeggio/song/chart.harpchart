@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Guitar lesson: Explore an E-minor shape. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "Explore an E-minor shape",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 60,
+    "key": "Em",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 60
+      }
+    ]
+  },
+  "instrument": {
+    "type": "guitar",
+    "strings": [
+      "E4",
+      "B3",
+      "G3",
+      "D3",
+      "A2",
+      "E2"
+    ],
+    "frets": 22,
+    "capo": 0,
+    "body": "acoustic"
+  },
+  "track": [
+    {
+      "id": "guitar-em-arpeggio-1",
+      "tick": 0,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E2",
+          "position": {
+            "string": 6,
+            "fret": 0
+          }
+        }
+      ],
+      "phrase": "Phrase 1",
+      "chord": "Em"
+    },
+    {
+      "id": "guitar-em-arpeggio-2",
+      "tick": 480,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B2",
+          "position": {
+            "string": 5,
+            "fret": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-3",
+      "tick": 960,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E3",
+          "position": {
+            "string": 4,
+            "fret": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-4",
+      "tick": 1440,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G3",
+          "position": {
+            "string": 3,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-5",
+      "tick": 1920,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B3",
+          "position": {
+            "string": 2,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-6",
+      "tick": 2400,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4",
+          "position": {
+            "string": 1,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-7",
+      "tick": 3840,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E2",
+          "position": {
+            "string": 6,
+            "fret": 0
+          }
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "guitar-em-arpeggio-8",
+      "tick": 4320,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B2",
+          "position": {
+            "string": 5,
+            "fret": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-9",
+      "tick": 4800,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E3",
+          "position": {
+            "string": 4,
+            "fret": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-10",
+      "tick": 5280,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G3",
+          "position": {
+            "string": 3,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-11",
+      "tick": 5760,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B3",
+          "position": {
+            "string": 2,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-12",
+      "tick": 6240,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4",
+          "position": {
+            "string": 1,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-13",
+      "tick": 7680,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E2",
+          "position": {
+            "string": 6,
+            "fret": 0
+          }
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "guitar-em-arpeggio-14",
+      "tick": 8160,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B2",
+          "position": {
+            "string": 5,
+            "fret": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-15",
+      "tick": 8640,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E3",
+          "position": {
+            "string": 4,
+            "fret": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-16",
+      "tick": 9120,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G3",
+          "position": {
+            "string": 3,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-17",
+      "tick": 9600,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B3",
+          "position": {
+            "string": 2,
+            "fret": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "guitar-em-arpeggio-18",
+      "tick": 10080,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "E4",
+          "position": {
+            "string": 1,
+            "fret": 0
+          }
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}
