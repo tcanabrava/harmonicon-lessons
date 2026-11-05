@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Flute lesson: One beat and two beats. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "One beat and two beats",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 60,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 60
+      }
+    ]
+  },
+  "instrument": {
+    "type": "flute",
+    "foot": "c"
+  },
+  "track": [
+    {
+      "id": "flute-note-lengths-1",
+      "tick": 0,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "flute-note-lengths-2",
+      "tick": 960,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-note-lengths-3",
+      "tick": 1440,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-note-lengths-4",
+      "tick": 3840,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "flute-note-lengths-5",
+      "tick": 4800,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-note-lengths-6",
+      "tick": 5280,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-note-lengths-7",
+      "tick": 7680,
+      "duration": 2.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "flute-note-lengths-8",
+      "tick": 8640,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "flute-note-lengths-9",
+      "tick": 9120,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

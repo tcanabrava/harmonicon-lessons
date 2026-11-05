@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Flute lesson: Two notes inside one beat. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "Two notes inside one beat",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 48,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 48
+      }
+    ]
+  },
+  "instrument": {
+    "type": "flute",
+    "foot": "c"
+  },
+  "track": [
+    {
+      "id": "flute-paired-eighths-1",
+      "tick": 0,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "flute-paired-eighths-2",
+      "tick": 240,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-3",
+      "tick": 480,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-4",
+      "tick": 720,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-5",
+      "tick": 1920,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-6",
+      "tick": 2160,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-7",
+      "tick": 2400,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-8",
+      "tick": 2640,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-9",
+      "tick": 2880,
+      "duration": 2.5,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-1-repeat",
+      "tick": 5760,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "flute-paired-eighths-2-repeat",
+      "tick": 6000,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-3-repeat",
+      "tick": 6240,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-4-repeat",
+      "tick": 6480,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-5-repeat",
+      "tick": 7680,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-6-repeat",
+      "tick": 7920,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-7-repeat",
+      "tick": 8160,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-8-repeat",
+      "tick": 8400,
+      "duration": 0.625,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-paired-eighths-9-repeat",
+      "tick": 8640,
+      "duration": 2.5,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

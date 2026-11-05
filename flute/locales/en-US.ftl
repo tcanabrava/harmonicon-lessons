@@ -5,3 +5,4 @@ lesson-track-tone = Tone and breathing
 lesson-track-navigation = Finger changes
 lesson-track-time = Pulse and rhythm
 lesson-track-scales = Scale fragments
+lesson-unit-flute-rhythm-reading = Read the rhythm

@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "format_version": "1.10.0",
+    "author": "Harmonicon",
+    "source": "Original exercise",
+    "license": "MIT",
+    "description": "Flute lesson: Keep counting through a rest. Pitch and timing assessment; physical technique is checked by the learner and teacher."
+  },
+  "song": {
+    "title": "Keep counting through a rest",
+    "artist": "Harmonicon Lessons",
+    "genre": "Exercise",
+    "tempo_bpm": 60,
+    "key": "C",
+    "time_signature": "4/4",
+    "difficulty": "easy"
+  },
+  "timing": {
+    "resolution": 480,
+    "tempo_map": [
+      {
+        "tick": 0,
+        "bpm": 60
+      }
+    ]
+  },
+  "instrument": {
+    "type": "flute",
+    "foot": "c"
+  },
+  "track": [
+    {
+      "id": "flute-counted-rests-1",
+      "tick": 0,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ],
+      "phrase": "Phrase 1"
+    },
+    {
+      "id": "flute-counted-rests-2",
+      "tick": 960,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-counted-rests-3",
+      "tick": 1920,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "flute-counted-rests-4",
+      "tick": 3360,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-counted-rests-5",
+      "tick": 5760,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ],
+      "phrase": "Phrase 2"
+    },
+    {
+      "id": "flute-counted-rests-6",
+      "tick": 6720,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-counted-rests-7",
+      "tick": 7680,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ],
+      "phrase": "Phrase 3"
+    },
+    {
+      "id": "flute-counted-rests-8",
+      "tick": 9120,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    },
+    {
+      "id": "flute-counted-rests-9",
+      "tick": 11520,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ],
+      "phrase": "Phrase 4"
+    },
+    {
+      "id": "flute-counted-rests-10",
+      "tick": 12480,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "A4"
+        }
+      ]
+    },
+    {
+      "id": "flute-counted-rests-11",
+      "tick": 13440,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "G4"
+        }
+      ]
+    },
+    {
+      "id": "flute-counted-rests-12",
+      "tick": 14880,
+      "duration": 1.0,
+      "play_mode": "single",
+      "events": [
+        {
+          "note": "B4"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "perfect_window_ms": 80,
+    "good_window_ms": 150,
+    "miss_window_ms": 220
+  }
+}

@@ -40,11 +40,13 @@ Old, unscoped harmonica packs remain supported by the game.
 
 ## Flute: first steps
 
-The concert-flute course has three units, ten lessons and nine original,
+The concert-flute course has four units, fourteen lessons and thirteen original,
 short playable exercises. It fits C-foot and B-foot flutes. Start with setup,
 a steady B4, breathing and pulse; connect B4–A4–G4, add C5 and D5, and then
 play a five-note fragment and a short melody. The E4/E5 octave exploration
-is an elective after the main path, not a requirement for finishing it.
+is an elective, not a requirement for continuing. A fourth unit develops
+quarter/half-note lengths, counted rests, paired eighth notes and a phrase
+in 3/4, using the pitches already learned.
 
 Pitch and timing are scored. Posture, breathing comfort, choice of fingering
 and articulation quality are listening, self-assessment and teacher checks.

@@ -1,0 +1,24 @@
+{
+  "id": "flute-paired-eighths",
+  "instrument": "flute",
+  "unit": "flute-rhythm-reading",
+  "track": "time",
+  "title_key": "lesson-flute-paired-eighths-title",
+  "body_key": "lesson-flute-paired-eighths-body",
+  "prerequisites": [
+    "flute-counted-rests"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 48,
+      "beats_per_bar": 4,
+      "feel": "straight"
+    }
+  ]
+}

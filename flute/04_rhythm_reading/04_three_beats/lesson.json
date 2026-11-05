@@ -1,0 +1,24 @@
+{
+  "id": "flute-three-beat-phrase",
+  "instrument": "flute",
+  "unit": "flute-rhythm-reading",
+  "track": "time",
+  "title_key": "lesson-flute-three-beat-phrase-title",
+  "body_key": "lesson-flute-three-beat-phrase-body",
+  "prerequisites": [
+    "flute-paired-eighths"
+  ],
+  "chart": "song/chart.harpchart",
+  "pass_criteria": {
+    "type": "accuracy",
+    "threshold": 0.7
+  },
+  "widgets": [
+    {
+      "type": "metronome",
+      "bpm": 60,
+      "beats_per_bar": 3,
+      "feel": "straight"
+    }
+  ]
+}

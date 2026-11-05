@@ -5,3 +5,4 @@ lesson-track-tone = Som e respiração
 lesson-track-navigation = Mudanças de digitação
 lesson-track-time = Pulsação e ritmo
 lesson-track-scales = Fragmentos de escala
+lesson-unit-flute-rhythm-reading = Leia o ritmo
