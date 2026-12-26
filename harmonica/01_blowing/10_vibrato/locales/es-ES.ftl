@@ -1,7 +1,10 @@
 lesson-vibrato-title = Vibrato
 lesson-vibrato-body =
-    El vibrato añade una leve oscilación a una nota sostenida — un pequeño movimiento de altura o volumen que hace que una nota larga suene viva en vez de estática.
-    La fuente clásica es el diafragma: un pulso suave "ja-ja-ja" en la respiración, el mismo músculo del ejercicio de respiración.
-    En este ejercicio, sostén cada nota con firmeza y deja que un pulso lento (unas cuatro o cinco veces por segundo) la recorra — el juego escucha esa oscilación.
-    Demasiado rápido suena como un temblor; demasiado lento suena como notas separadas. Busca una onda suave y uniforme.
-    Si no registra nada, exagera el pulso más de lo que parece natural al principio — siempre puedes suavizarlo después de que el micrófono confirme que está ahí.
+    Sopla una nota estable en +4. Haz que el aire pulse suavemente como si susurraras «ja ja ja».
+    Mantén el sonido entre pulsos. Escucha cómo ondula la nota.
+
+    Quédate en el agujero 4 y aspira -4. Prueba la misma pulsación suave al tomar aire.
+    Pon el metrónomo a 60. Prueba dos pulsaciones por clic y luego cuatro. Relaja la garganta.
+
+    Pasa al agujero 5. Prueba +5 y luego -5. Busca cuatro o cinco pulsaciones suaves por segundo.
+    En el ejercicio, mantén cada nota durante cinco clics a 60 BPM y descansa uno. Mantén el pulso regular.

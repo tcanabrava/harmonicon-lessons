@@ -6,5 +6,5 @@ lesson-single-note-body =
     Di «tu» y apoya la armónica en la parte blanda del interior de los labios. Relaja la mandíbula y levanta un poco la parte trasera de la armónica.
     Prueba +4 otra vez. Si oyes dos notas, cierra un poco los labios y deja pasar menos aire.
 
-    Practica el patrón de abajo en los agujeros 4, 5 y 6. Respira con suavidad al pasar de uno a otro.
+    Prueba los agujeros 4, 5 y 6. Toca dos pulsos y descansa dos. Mantén la última nota tres pulsos.
     Cuando empieces la lección, toca cada nota al llegar a la línea y mantenla hasta el final de la barra de color.

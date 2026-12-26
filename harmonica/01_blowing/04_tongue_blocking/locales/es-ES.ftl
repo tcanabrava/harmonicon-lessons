@@ -1,7 +1,10 @@
-lesson-tongue-blocking-title = Bloqueo de Lengua
+lesson-tongue-blocking-title = Bloqueo con la lengua
 lesson-tongue-blocking-body =
-    Hasta ahora diste forma a las notas con los labios (frunciendo) — el bloqueo de lengua es la otra embocadura clásica: cubre varios agujeros con la boca, y apoya la lengua plana sobre la armónica para bloquear todos menos uno.
-    Levanta la lengua de un agujero y suena solo, exactamente igual que una nota única con los labios fruncidos — el micrófono realmente no puede distinguir las dos técnicas, así que esta lección no puede verificar cuál estás usando.
-    Lo que el bloqueo de lengua desbloquea y el fruncido no puede: aparta la lengua de dos agujeros de los extremos a la vez (bloqueando solo los del medio) y consigues una división de octava — dos notas, una octava de distancia, sonando juntas.
-    También te deja golpear la lengua contra un agujero rítmicamente para un pulso percusivo tipo "chaca-chaca", y cambiar de esquina de la boca a mitad de frase sin perder el sello de aire.
-    Prueba la lección de división de octava a continuación — es la recompensa concreta y medible de esta técnica: el juego puede oír si las dos notas de la división suenan juntas, aunque no pueda oír el bloqueo de lengua en sí.
+    Cubre con los labios los agujeros del 1 al 4. Relaja la mandíbula y lleva la lengua hacia atrás.
+    Sopla suavemente por los cuatro a la vez (+1/+2/+3/+4). Escucha cómo suena el acorde.
+
+    Sin mover los labios, apoya la parte plana de la lengua sobre los agujeros 1, 2 y 3. Las marcas × te indican dónde.
+    Sopla por la abertura de la derecha. Solo debería sonar +4.
+
+    En un clic, levanta la lengua para oír el acorde. En el siguiente, vuelve a tapar los tres agujeros para oír +4.
+    Repítelo cuatro veces. El micrófono oye la nota, pero solo tú puedes sentir dónde está la lengua.

@@ -1,7 +1,10 @@
 lesson-vibrato-title = Vibrato
 lesson-vibrato-body =
-    Vibrato adds a subtle wobble to a held note — a little movement in pitch or volume that makes a long tone feel alive instead of static.
-    The classic source is your diaphragm: a gentle pulsing "huh-huh-huh" in your breath, the same muscle you used in the breathing drill.
-    In this drill, hold each note steady, then let a slow pulse (about four or five times a second) ripple through it — the game listens for that oscillation.
-    Too fast sounds like a shiver; too slow just sounds like separate notes. Aim for a smooth, even wave.
-    If nothing registers, exaggerate the pulse more than feels natural at first — you can always dial it back once the mic confirms it's actually there.
+    Blow a steady +4. Now gently pulse the air as if whispering “ha ha ha”.
+    Keep the note going between pulses. Listen for a smooth ripple in the sound.
+
+    Stay on hole 4 and draw -4. Try the same gentle pulse as you breathe in.
+    Set the metronome to 60. Try two pulses per click, then four. Keep your throat relaxed.
+
+    Move to hole 5. Try +5, then -5. Aim for four or five small pulses each second.
+    In the drill, hold each note for five clicks at 60 BPM and rest for one. Keep the pulses even.

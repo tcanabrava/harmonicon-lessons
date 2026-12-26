@@ -6,5 +6,5 @@ lesson-single-note-body =
     Diga “tu” e apoie a gaita na parte macia de dentro dos lábios. Relaxe o queixo e levante um pouco a parte de trás da gaita.
     Tente tocar +4 de novo. Se ouvir duas notas, feche um pouco mais os lábios e diminua o fluxo de ar.
 
-    Experimente o padrão abaixo nos furos 4, 5 e 6. Respire de leve ao passar de um furo para outro.
+    Experimente os furos 4, 5 e 6. Toque por dois tempos e descanse por dois. Segure a última nota por três tempos.
     Ao iniciar a lição, toque cada nota quando ela chegar à linha e segure até o fim da barra colorida.

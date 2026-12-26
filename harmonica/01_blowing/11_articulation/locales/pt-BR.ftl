@@ -1,7 +1,10 @@
-lesson-articulation-title = Articulação: Tonguing Ta-Ka
+lesson-articulation-title = Articulação com ta e ka
 lesson-articulation-body =
-    Tonguing é como você separa notas com clareza sem mover o sopro ou a embocadura — diga "ta" ou "ka" com a língua em cada nota nova, como apertar um interruptor.
-    "Ta-ka" alterna a frente e o fundo da língua, permitindo articular notas repetidas rápidas sem cansar o ar.
-    Neste exercício, o mesmo furo se repete em colcheias constantes — o jogo não escuta sua língua diretamente, mas uma sequência de notas presas, sem tonguing, só pontua o primeiro ataque. Rearticular cada uma é o que faz o resto valer.
-    Comece devagar e exagerado; a velocidade vem depois, a clareza vem primeiro.
-    Se suas notas embaçarem numa nota longa só na pista, você não está parando o ar completamente entre elas — uma língua mais firme resolve.
+    Sopre +4. Sem usar a voz, forme “ta” com a ponta da língua e “ka” com a parte de trás.
+    Deixe cada toque cortar o ar por um instante. Ouça dois ataques claros no mesmo furo.
+
+    Continue em +4 e ligue o metrônomo. Toque “ta” em cada clique e “ka” no meio do caminho até o próximo.
+    Siga os blocos. Toque “ta” nos números e “ka” em cada &. Quatro cliques dão oito notas.
+
+    Experimente o mesmo ritmo ao aspirar -4. Após uma pausa curta, sopre +5.
+    No exercício, toque oito notas curtas em cada grupo. Se elas se misturarem, vá mais devagar e separe os ataques.

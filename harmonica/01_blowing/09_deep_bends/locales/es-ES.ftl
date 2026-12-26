@@ -1,7 +1,10 @@
-lesson-deep-bends-title = Bends Profundos: 2 y 3 Aspirado
+lesson-deep-bends-title = Bends más profundos en los agujeros 2 y 3
 lesson-deep-bends-body =
-    Los agujeros 2 y 3 aspirados son donde realmente vive el blues de 2ª posición — ambos pueden bajar más que el agujero 4, medio tono y un tono entero.
-    Cuanto más profundo el bend, más atrás necesitan ir la lengua y la mandíbula — piensa en la vocal deslizando de "i" a "o" a "u".
-    En este ejercicio, el 2 aspirado hace medio tono y luego un tono entero, y el 3 aspirado hace lo mismo — escucha dos alturas distintas por debajo de la nota natural en cada agujero.
-    Estas son las dos notas más expresivas de toda la armónica — las notas "azules" que le dan su voz al instrumento.
-    Si el bend de tono entero no baja lo suficiente, no fuerces con presión — relaja aún más la garganta; la tensión ahoga el bend en vez de profundizarlo.
+    Aspira por el agujero 2. Ajusta la boca para hacer un bend de medio tono (-2').
+    Lleva la lengua un poco más atrás, como si dijeras «u». Busca -2'', un tono entero por debajo de la nota original.
+
+    Pasa al agujero 3. Empieza con -3' y baja un poco más hasta -3''.
+    Cada marca baja la nota medio tono. Busca dos alturas distintas y mantén la aspiración suave.
+
+    Inicia el patrón. Toca primero -2' y -2''. Repite los dos bends en el agujero 3.
+    Dedica cuatro pulsos a cada casilla. Si se corta el sonido, relaja la mandíbula y mueve menos la lengua.

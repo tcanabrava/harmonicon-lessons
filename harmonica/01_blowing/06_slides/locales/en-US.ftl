@@ -1,6 +1,10 @@
 lesson-slides-title = Slides
 lesson-slides-body =
-    Two different techniques share the name "slide" on harmonica — this drill covers both.
-    The first is a physical slide: move the harmonica sideways across your embouchure from one hole to the next, keeping the seal unbroken instead of stopping and re-starting your breath for each note. In this drill, slide smoothly through holes 4-5-6 blow — the game hears three ordinary notes, but the technique is in how you connect them, not just in playing them correctly.
-    The second is a bend release: attack a note already bent down, then let it glide back up to its natural pitch — a classic blues cry. In this drill, bend the 2 draw down a half step and hold it, then release smoothly up to the natural note; the game validates the bent pitch at the moment you strike it.
-    Keep your air steady through both — the slide should sound like one continuous breath, not a series of separate attacks.
+    Blow +4. Keep the air flowing as you slide to +5 and then +6. The arrows show the order.
+    Keep your lips in contact with the harmonica. Listen for three notes in one breath.
+
+    Try +4, +5 and +6 again. Spend the same amount of time on each hole.
+    Pause, return to hole 4 and repeat. If you hear gaps, relax your lips and slow down.
+
+    For the last slide, stay on hole 2. Draw with a half-step bend (-2'), then relax your tongue to let the pitch rise to -2.
+    Keep drawing as the pitch rises. If bends are new to you, try the first bend lesson.

@@ -1,7 +1,10 @@
-lesson-first-bend-title = Your First Bend: 4 Draw
+lesson-first-bend-title = Your First Bend on Hole 4
 lesson-first-bend-body =
-    The 4-draw half-step bend is the classic first bend every harmonica player learns — lower your tongue and jaw slightly while drawing, as if saying "eee" sliding to "ohh".
-    Don't clench your throat; the bend comes from shaping the inside of your mouth, not from squeezing harder.
-    In this drill, plain 4 draw alternates with a bent 4 draw — listen for the pitch dropping a half step lower each time you bend.
-    Play with the Bending Trainer (from the Play menu) if you want to hear the target pitch and check your intonation before coming back here.
-    A flat, wandering bend still counts if it lands close enough — precision comes with practice, so don't chase perfection on day one.
+    Draw gently on hole 4 (-4). Hold the note steady for a few seconds.
+    Listen closely to the pitch. This is the sound you will come back to.
+
+    Keep drawing. Slowly change the shape of your mouth from “ee” to “oh” without using your voice.
+    Listen for the pitch to drop. The mark in -4' means a bend down by one half step.
+
+    Try -4 and then -4'. Keep your jaw relaxed and use the same gentle breath for both.
+    Start the pattern. Each box lasts four beats. Hold for three and a half, then rest for half a beat.

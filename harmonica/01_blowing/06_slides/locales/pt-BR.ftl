@@ -1,6 +1,10 @@
-lesson-slides-title = Slides
+lesson-slides-title = Deslizamentos
 lesson-slides-body =
-    Duas técnicas diferentes dividem o nome "slide" na gaita — este exercício cobre as duas.
-    A primeira é um slide físico: mova a gaita de lado pela embocadura, de um furo pro outro, mantendo a vedação sem quebrar em vez de parar e recomeçar o sopro a cada nota. Neste exercício, deslize suavemente pelos furos 4-5-6 soprados — o jogo escuta três notas comuns, mas a técnica está em como você conecta elas, não só em acertá-las.
-    A segunda é a liberação de bend: ataque uma nota já dobrada pra baixo, e deixe ela subir suavemente até a nota natural — um choro clássico do blues. Neste exercício, dobre o furo 2 sugado meio tom pra baixo e segure, depois libere suavemente até a nota natural; o jogo valida a nota dobrada no momento em que você a toca.
-    Mantenha o ar constante nos dois — o slide deve soar como um sopro contínuo só, não uma série de ataques separados.
+    Sopre +4. Mantenha o ar fluindo enquanto desliza para +5 e depois para +6. As setas mostram a ordem.
+    Mantenha os lábios em contato com a gaita. Ouça três notas em um só sopro.
+
+    Toque +4, +5 e +6 de novo. Passe o mesmo tempo em cada furo.
+    Faça uma pausa, volte ao furo 4 e repita. Se ouvir cortes no som, relaxe os lábios e vá mais devagar.
+
+    Para terminar, fique no furo 2. Aspire com um bend de meio tom (-2') e relaxe a língua para subir até -2.
+    Continue aspirando enquanto a nota sobe. Se nunca fez um bend, experimente a aula do primeiro bend.

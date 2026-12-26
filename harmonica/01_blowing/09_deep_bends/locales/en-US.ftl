@@ -1,7 +1,10 @@
-lesson-deep-bends-title = Deep Bends: 2 and 3 Draw
+lesson-deep-bends-title = Deeper Bends on Holes 2 and 3
 lesson-deep-bends-body =
-    Holes 2 and 3 draw are where 2nd-position blues really lives — both can bend down further than hole 4, a half step and a full whole step.
-    The deeper the bend, the further back your tongue and jaw need to move — think the vowel sliding from "ee" through "oh" to "oo".
-    In this drill, 2 draw bends a half step then a whole step, then 3 draw does the same — listen for two distinct pitches below the natural note on each hole.
-    These are the two most expressive notes on the whole harmonica — the "blue" notes that give the instrument its voice.
-    If the whole-step bend won't drop far enough, don't force it with pressure — relax your throat further instead; tension chokes the bend rather than deepening it.
+    Draw on hole 2. Shape your mouth for a half-step bend (-2').
+    Move your tongue back a little more, as if saying “oo”. Aim for -2'', a whole step below the original note.
+
+    Move to hole 3. Start with -3' and lower the pitch again to -3''.
+    Each mark lowers the target by one half step. Listen for two distinct pitches and keep the air gentle.
+
+    Start the pattern below. Play -2' and -2'' first. Repeat the two depths on hole 3.
+    Allow four beats per box. If the sound cuts out, loosen your jaw and try a smaller tongue movement.

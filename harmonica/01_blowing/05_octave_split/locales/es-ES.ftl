@@ -1,7 +1,10 @@
-lesson-octave-split-title = Divisiones de Octava
+lesson-octave-split-title = Octavas
 lesson-octave-split-body =
-    El bloqueo de lengua permite tocar dos agujeros a la vez, silenciando los que quedan entre ellos — el clásico es la división de octava.
-    Apoya la lengua plana sobre la armónica, cubriendo los dos agujeros del medio, y deja pasar el aire solo por el agujero de cada lado.
-    En los agujeros 1 y 4 soplados juntos suenan Do4 y Do5 — la misma nota, una octava más arriba. Los agujeros 2 y 5, y los agujeros 3 y 6, funcionan igual.
-    En este ejercicio, los dos agujeros de cada división deben sonar juntos, igual que un acorde — el bloqueo de lengua en sí no se puede verificar por el micrófono, pero la octava que produce sí.
-    Si solo oyes una nota, revisa que la lengua cubra del todo los agujeros del medio, en vez de quedar ladeada hacia un lado.
+    Cubre con los labios los agujeros del 1 al 4. Apoya la lengua en los dos marcados con ×.
+    Sopla por ambas comisuras a la vez (+1/+4). ¿Oyes la misma nota grave y aguda? Esa distancia es una octava.
+
+    Desplázate un agujero a la derecha. Tapa el 3 y el 4 con la lengua y sopla +2/+5.
+    Si solo suena un lado, centra la lengua y deja una pequeña abertura en cada comisura.
+
+    Avanza otro agujero a la derecha. Tapa el 4 y el 5 para tocar +3/+6.
+    Inicia el patrón. Toca cada pareja dos veces, con cuatro pulsos por casilla. Las dos notas deben empezar juntas.

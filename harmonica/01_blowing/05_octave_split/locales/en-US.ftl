@@ -1,7 +1,10 @@
 lesson-octave-split-title = Octave Splits
 lesson-octave-split-body =
-    Tongue blocking lets you play two holes at once while muting the ones between them — the classic move is an octave split.
-    Rest your tongue flat against the harmonica, covering the two holes in the middle, and let air pass only through the hole on each side.
-    Holes 1 and 4 blown together give you C4 and C5 — the same note, an octave apart. Holes 2 and 5, and holes 3 and 6, work the same way.
-    In this drill, both holes of each split must ring out together, exactly like a chord — the tongue-blocking technique itself can't be verified by the mic, but the octave it produces can.
-    If you only hear one note, check that your tongue fully covers the middle holes rather than resting off to one side.
+    Cover holes 1 to 4 with your lips. Rest your tongue on the two holes marked ×.
+    Blow through both corners at once (+1/+4). Hear the same note low and high? That distance is an octave.
+
+    Move one hole to the right. Cover holes 3 and 4 with your tongue and blow +2/+5.
+    If only one side sounds, center your tongue and leave a small opening at each corner.
+
+    Move one more hole to the right. Block 4 and 5 to play +3/+6.
+    Start the pattern below. Play each pair twice, allowing four beats for each box. Listen for both notes to start together.

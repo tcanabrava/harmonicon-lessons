@@ -1,7 +1,10 @@
-lesson-octave-split-title = Divisão de Oitava
+lesson-octave-split-title = Oitavas
 lesson-octave-split-body =
-    O bloqueio de língua deixa tocar dois furos ao mesmo tempo, abafando os furos entre eles — o clássico é a divisão de oitava.
-    Apoie a língua achatada sobre a gaita, cobrindo os dois furos do meio, e deixe o ar passar só pelo furo de cada lado.
-    Nos furos 1 e 4 soprados juntos você ouve Dó4 e Dó5 — a mesma nota, uma oitava acima. Os furos 2 e 5, e os furos 3 e 6, funcionam do mesmo jeito.
-    Neste exercício, os dois furos de cada divisão precisam soar juntos, igual a um acorde — o bloqueio de língua em si não dá pra verificar pelo microfone, mas a oitava que ele produz dá.
-    Se só ouvir uma nota, confira se a língua está cobrindo os furos do meio por inteiro, em vez de ficar torta para um lado.
+    Cubra os furos de 1 a 4 com os lábios. Apoie a língua nos dois furos marcados com ×.
+    Sopre pelos dois cantos da boca ao mesmo tempo (+1/+4). Ouviu a mesma nota grave e aguda? Essa distância é uma oitava.
+
+    Avance um furo para a direita. Cubra os furos 3 e 4 com a língua e sopre +2/+5.
+    Se só um lado soar, centralize a língua e deixe uma pequena abertura em cada canto da boca.
+
+    Avance mais um furo para a direita. Cubra o 4 e o 5 para tocar +3/+6.
+    Inicie o padrão abaixo. Toque cada par duas vezes, com quatro tempos por bloco. As duas notas devem começar juntas.

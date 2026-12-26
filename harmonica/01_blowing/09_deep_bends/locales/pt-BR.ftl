@@ -1,7 +1,10 @@
-lesson-deep-bends-title = Bends Profundos: 2 e 3 Sugado
+lesson-deep-bends-title = Bends mais profundos nos furos 2 e 3
 lesson-deep-bends-body =
-    Os furos 2 e 3 sugados são onde o blues de 2ª posição realmente vive — os dois podem baixar mais que o furo 4, meio tom e um tom inteiro.
-    Quanto mais fundo o bend, mais para trás a língua e o queixo precisam ir — pense na vogal deslizando de "i" pra "o" pra "u".
-    Neste exercício, o 2 sugado faz meio tom e depois um tom inteiro, e o 3 sugado faz o mesmo — escute duas alturas distintas abaixo da nota natural em cada furo.
-    Essas são as duas notas mais expressivas de toda a gaita — as notas "azuis" que dão a voz do instrumento.
-    Se o bend de tom inteiro não descer o suficiente, não force com pressão — relaxe ainda mais a garganta; a tensão sufoca o bend em vez de aprofundá-lo.
+    Aspire pelo furo 2. Ajuste a boca para fazer um bend de meio tom (-2').
+    Recue um pouco mais a língua, como se dissesse “u”. Busque -2'', um tom inteiro abaixo da nota original.
+
+    Passe para o furo 3. Comece com -3' e desça mais um pouco até -3''.
+    Cada marca abaixa a nota em meio tom. Ouça duas alturas distintas e mantenha a aspiração suave.
+
+    Inicie o padrão. Toque primeiro -2' e -2''. Repita os dois bends no furo 3.
+    Conte quatro tempos por bloco. Se o som sumir, relaxe a mandíbula e mova menos a língua.

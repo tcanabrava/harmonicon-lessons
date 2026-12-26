@@ -1,6 +1,10 @@
 lesson-slides-title = Deslizamientos
 lesson-slides-body =
-    Dos técnicas distintas comparten el nombre "slide" en la armónica — este ejercicio cubre las dos.
-    La primera es un deslizamiento físico: mueve la armónica de lado por tu embocadura, de un agujero al siguiente, manteniendo el sello sin romperlo en vez de parar y reiniciar la respiración en cada nota. En este ejercicio, desliza suavemente por los agujeros 4-5-6 soplados — el juego escucha tres notas normales, pero la técnica está en cómo las conectas, no solo en tocarlas bien.
-    La segunda es una liberación de bend: ataca una nota ya doblada hacia abajo, y déjala subir suavemente hasta la nota natural — un lamento clásico del blues. En este ejercicio, dobla el agujero 2 aspirado medio tono hacia abajo y sostenla, luego libérala suavemente hasta la nota natural; el juego valida la nota doblada en el momento en que la tocas.
-    Mantén el aire constante en ambas — el deslizamiento debe sonar como una sola respiración continua, no una serie de ataques separados.
+    Sopla +4. Mantén el aire en movimiento mientras pasas a +5 y luego a +6. Las flechas indican el orden.
+    Mantén los labios en contacto con la armónica. Escucha tres notas en un solo soplo.
+
+    Vuelve a tocar +4, +5 y +6. Dedica el mismo tiempo a cada agujero.
+    Haz una pausa, vuelve al agujero 4 y repite. Si oyes cortes, relaja los labios y ve más despacio.
+
+    Para terminar, quédate en el agujero 2. Aspira con un bend de medio tono (-2') y relaja la lengua para subir a -2.
+    Sigue aspirando mientras sube la nota. Si nunca has hecho un bend, prueba la lección de iniciación al bend.
