@@ -1,7 +1,10 @@
-lesson-minor-pentatonic-scale-title = Escala Pentatónica Menor
+lesson-minor-pentatonic-scale-title = Escala pentatónica menor
 lesson-minor-pentatonic-scale-body =
-    Seis notas, subiendo y bajando: 2 aspirado, 3 aspirado doblado, 4 soplado, 4 aspirado, 5 aspirado, 6 soplado — la escala de blues que ya conoces, sin la nota azul (la 5ª bemol).
-    Esta es la escala pentatónica menor, una de las escalas más usadas en el blues, el rock y la música folk — y en esta armónica, es solo la escala de blues sin una nota.
-    Como deja fuera la nota que exige el oído más fino (la 5ª bemol queda en una posición incómoda entre las otras dos), suele ser más fácil tocarla limpia en una frase rápida que la escala de blues completa.
-    Fíjate en cómo suena completa y con sabor a blues por sí sola — la 5ª bemol es un condimento, no una obligación.
-    Cuando esta forma te resulte tan automática como la escala de blues completa, prueba a alternar entre las dos a mitad de frase — es exactamente la elección que hacen los improvisadores de verdad sobre la marcha.
+    Aspira -2, baja medio tono en -3' y sopla +4. Escucha el comienzo de la escala de blues.
+    Pulsa el botón de reproducción. Mantén cada nota tres segundos y medio y descansa medio segundo.
+
+    Aspira -4 sin bend y pasa a -5. Sopla +6 al final.
+    Acabas de tocar la escala de blues sin el bend del agujero 4. Esta escala tiene cinco notas distintas.
+
+    Compara -2 con +6. Es la misma nota a una octava de distancia. Por eso hay seis casillas al subir.
+    Toca dos veces la nota más alta y sigue las casillas al bajar. Reserva el bend para el agujero 3.

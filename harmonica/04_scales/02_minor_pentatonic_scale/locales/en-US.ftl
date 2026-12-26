@@ -1,7 +1,10 @@
 lesson-minor-pentatonic-scale-title = Minor Pentatonic Scale
 lesson-minor-pentatonic-scale-body =
-    Six notes, up and down: 2 draw, 3 draw bent, 4 blow, 4 draw, 5 draw, 6 blow — the blues scale you already know, with the blue note (the flatted 5th) left out.
-    This is the minor pentatonic scale, one of the most widely used scales across blues, rock, and folk playing — and on this harp, it's just the blues scale minus one note.
-    Because it drops the note that needs the trickiest ear (the flatted 5th sits awkwardly between two others), it's often easier to play cleanly in a fast lick than the full blues scale.
-    Notice how it still sounds complete and bluesy on its own — the flatted 5th is a spice, not a requirement.
-    Once this shape feels as automatic as the full blues scale, try switching between the two mid-phrase — that's exactly the choice real improvisers make on the fly.
+    Draw -2, bend -3' down half a step, then blow +4. Listen for the start of the blues scale.
+    Press play to practise. Hold each note for three and a half seconds, then rest for half a second.
+
+    Draw -4 without bending, then move to -5. Blow +6 at the top.
+    You just played the blues scale without the bend on hole 4. Five different notes make up this scale.
+
+    Compare -2 with +6. They’re the same note an octave apart. That’s why you see six boxes on the way up.
+    Play the top note twice, then follow the boxes down. Save the bend for hole 3.

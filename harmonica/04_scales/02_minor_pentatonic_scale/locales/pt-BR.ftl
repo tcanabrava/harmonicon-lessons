@@ -1,7 +1,10 @@
-lesson-minor-pentatonic-scale-title = Escala Pentatônica Menor
+lesson-minor-pentatonic-scale-title = Escala pentatônica menor
 lesson-minor-pentatonic-scale-body =
-    Seis notas, subindo e descendo: 2 sugado, 3 sugado dobrado, 4 sopro, 4 sugado, 5 sugado, 6 sopro — a escala de blues que você já conhece, sem a nota azul (a 5ª bemol).
-    Essa é a escala pentatônica menor, uma das escalas mais usadas no blues, rock e música folk — e nessa gaita, é só a escala de blues sem uma nota.
-    Como ela deixa de fora a nota que exige o ouvido mais afiado (a 5ª bemol fica numa posição incômoda entre as outras duas), muitas vezes é mais fácil tocar limpo numa frase rápida do que com a escala de blues completa.
-    Repare como ela ainda soa completa e bluesy sozinha — a 5ª bemol é um tempero, não uma obrigação.
-    Quando essa forma ficar tão automática quanto a escala de blues completa, tente alternar entre as duas no meio de uma frase — é exatamente a escolha que improvisadores de verdade fazem na hora.
+    Aspire -2, desça meio tom em -3' e sopre +4. Ouça o começo da escala de blues.
+    Aperte o botão de reprodução. Segure cada nota por três segundos e meio e descanse por meio segundo.
+
+    Aspire -4 sem bend e passe para -5. Sopre +6 no fim.
+    Você tocou a escala de blues sem o bend do furo 4. Essa escala tem cinco notas diferentes.
+
+    Compare -2 com +6. É a mesma nota com uma oitava de diferença. Por isso há seis blocos na subida.
+    Toque duas vezes a nota mais aguda e siga os blocos na descida. Guarde o bend para o furo 3.

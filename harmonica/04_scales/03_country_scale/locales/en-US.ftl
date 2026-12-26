@@ -1,7 +1,13 @@
 lesson-country-scale-title = The Country Scale
 lesson-country-scale-body =
-    Nine notes, up and down, using only natural blow and draw notes — no bending at all: 1 blow, 1 draw, 2 blow, 2 draw, 4 blow, 4 draw, 5 blow, 6 blow, 6 draw.
-    This is the major pentatonic scale, nicknamed "the Country scale" in harmonica pedagogy because it's the sound of country, folk, and old-time playing — bright and open rather than bluesy.
-    Notice the jump between 2 draw and 4 blow: this harp simply doesn't have a natural note in between at this octave, which is exactly why the scale skips there.
-    Because nothing here needs bending, this is a great scale to reach for early, or any time you want a cheerful, un-bluesy sound instead of the blues scale's darker color.
-    Compare how different this feels from the blues scale runs elsewhere in this unit — same instrument, same key, a completely different mood.
+    Blow +1, draw -1, then do the same on hole 2 with +2 and -2. This whole scale uses unbent notes.
+    Each box lasts four seconds. Play for three and a half, then rest for half a second.
+
+    Skip hole 3. Blow +4 and draw -4. Blow +5 and +6, then draw -6 at the top.
+    Listen to that first jump. On a C harmonica, you go from G up to C.
+
+    Draw -6 again to start back down. Blow +6 and +5. Draw -4 and blow +4.
+    Keep your lips on hole 4 for the last two notes. Let the change of breath do the work.
+
+    Skip hole 3 again. Draw -2, blow +2, draw -1 and finish on +1.
+    Now start the drill. Join all four phrases and listen for the first note to come back at the end.

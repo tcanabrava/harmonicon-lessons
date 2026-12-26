@@ -1,7 +1,10 @@
-lesson-minor-pentatonic-improv-title = Improvisação Pentatônica Menor
+lesson-minor-pentatonic-improv-title = Improvisação na pentatônica menor
 lesson-minor-pentatonic-improv-body =
-    Mais uma Jam Session aberta, dessa vez calibrada pela escala pentatônica menor da lição que você acabou de terminar — a escala de blues sem a 5ª bemol.
-    Tudo que você tocar é medido contra essa forma de seis-notas-menos-uma, em vez da hexatônica de blues completa que as outras lições de jam usam.
-    Você vai perceber que ela perdoa menos — não tem nota azul pra te salvar se uma frase escapar, só as cinco notas pentatônicas limpas, dentro ou fora.
-    Essa é exatamente a escala que músicos de verdade buscam quando querem algo que sempre soa "seguro" sobre quase qualquer acorde — essa confiabilidade é o motivo de praticá-la sozinha.
-    Quando sentir que está pronto pra parar, abra o menu de pausa e aperte "Finalizar Lição" — julgada por quanto do que você tocou ficou dentro da escala pentatônica menor.
+    Experimente uma frase na pentatônica de sol menor. Com uma gaita em C (dó), aspire -2, desça meio tom em -3' e sopre +4.
+    Ligue o metrônomo. Toque a frase em uma casa e descanse quatro tempos na próxima.
+
+    Com uma gaita em C, responda com -5 e -4. Aspire as duas notas sem bend. Experimente terminar em -2.
+    Ative “Guias” na sessão. Os nomes em verde ajudam a encontrar a escala na sua gaita.
+
+    Escolha três notas e mude a ordem a cada vez. Ouça onde cabe uma pausa.
+    Tente atingir 80% em verde (escala) ou dourado (acorde). Pause e escolha “Concluir lição” para ver sua pontuação.

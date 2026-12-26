@@ -1,7 +1,13 @@
-lesson-country-scale-title = La Escala Country
+lesson-country-scale-title = La escala country
 lesson-country-scale-body =
-    Nueve notas, subiendo y bajando, usando solo notas naturales de soplado y aspirado — sin doblar nada: 1 soplado, 1 aspirado, 2 soplado, 2 aspirado, 4 soplado, 4 aspirado, 5 soplado, 6 soplado, 6 aspirado.
-    Esta es la escala pentatónica mayor, apodada "escala Country" en la pedagogía de la armónica porque es el sonido del country, el folk y la música old-time — brillante y abierta, a diferencia del blues.
-    Fíjate en el salto entre 2 aspirado y 4 soplado: esta armónica simplemente no tiene una nota natural en medio en esa octava, y por eso la escala salta ahí.
-    Como nada aquí necesita doblado, es una excelente escala para usar pronto en tu aprendizaje, o siempre que quieras un sonido alegre y nada bluesy en vez del color más oscuro de la escala de blues.
-    Compara lo distinto que suena esto de las frases de escala de blues del resto de esta unidad — mismo instrumento, misma tonalidad, un ambiente completamente diferente.
+    Sopla +1 y aspira -1. Haz lo mismo en el agujero 2 con +2 y -2. Toda la escala se toca sin bends.
+    Cada casilla dura cuatro segundos. Toca tres segundos y medio y descansa medio segundo.
+
+    Salta el agujero 3. Sopla +4 y aspira -4. Sopla +5 y +6 y termina aspirando -6.
+    Escucha el primer salto. En una armónica en C (do), subes de sol a do.
+
+    Aspira -6 otra vez para empezar a bajar. Sopla +6 y +5. Aspira -4 y sopla +4.
+    Deja los labios en el agujero 4 para las dos últimas notas. Solo cambia la dirección del aire.
+
+    Salta otra vez el agujero 3. Aspira -2, sopla +2, aspira -1 y termina en +1.
+    Inicia el ejercicio. Une las cuatro frases y escucha cómo vuelve a sonar la primera nota al final.

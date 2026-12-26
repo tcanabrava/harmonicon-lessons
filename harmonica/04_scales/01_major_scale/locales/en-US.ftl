@@ -1,7 +1,10 @@
 lesson-major-scale-title = The Major Scale
 lesson-major-scale-body =
-    Eight notes, up and down: 1 blow, 1 draw, 2 blow, 2 draw bent a whole step, 3 blow, 3 draw bent a whole step, 3 draw, 4 blow.
-    Blues harmonica lives on the blues scale, but the plain major scale is the foundation everything else — including that blues sound — bends away from.
-    Two of these notes need the whole-step draw bends from the deep-bends drill, landing on F and A instead of the natural notes those holes sing when you don't bend at all.
-    Play it slowly, listening for exactly where the pitch needs to land — a shallow bend undershoots and still sounds like the natural note underneath it.
-    Once you can hear the difference between a natural note and its neighboring bent note, you're ready to use this scale for real melodies, not just this drill.
+    Blow +1, then draw -1 without moving your lips. Listen for the pitch to rise.
+    Press play below. Each box lasts four seconds. Play for three and a half, then rest for half a second.
+
+    Blow +2. Stay on hole 2 and draw with a whole-step bend (-2''). Then blow +3.
+    The two marks mean two half steps. On a C harmonica, the bent note is F, right between E and G.
+
+    Bend -3'' down a whole step. Keep drawing and release to -3. Blow +4 at the top.
+    That last note is one octave above the first. Play it again, then follow the boxes back down.

@@ -1,7 +1,10 @@
 lesson-minor-pentatonic-improv-title = Minor Pentatonic Improvisation
 lesson-minor-pentatonic-improv-body =
-    Another open Jam Session, this time keyed to the minor pentatonic scale from the drill you just finished — the blues scale with its flatted 5th left out.
-    Everything you play is measured against that six-note-minus-one shape instead of the full blues hexatonic the other jam lessons use.
-    You'll find it forgives less — there's no blue note to fall back into if a lick strays, just the five clean pentatonic tones, in or out.
-    This is exactly the scale real players reach for when they want something that always sounds "safe" over almost any chord — that reliability is the whole point of practicing it on its own.
-    When you feel ready to stop, open the pause menu and press "Finish Lesson" — judged by how much of what you played stayed inside the minor pentatonic scale.
+    Try a short phrase in G minor pentatonic. On a C harmonica, draw -2, bend -3' down half a step and blow +4.
+    Start the metronome. Play the phrase in one box, then rest for four beats in the next.
+
+    Answer with -5 and -4 on a C harmonica. Draw both notes without bending. Try ending on -2.
+    In the jam, turn on Guides. Use the green note names to find the scale on your harmonica.
+
+    Choose any three notes and change the order each time. Listen for a good place to stop.
+    Aim for 80% green (scale) or gold (chord). Pause and choose “Finish Lesson” to see your score.

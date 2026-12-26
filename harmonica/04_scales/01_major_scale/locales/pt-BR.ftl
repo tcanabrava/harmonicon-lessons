@@ -1,7 +1,10 @@
-lesson-major-scale-title = A Escala Maior
+lesson-major-scale-title = A escala maior
 lesson-major-scale-body =
-    Oito notas, subindo e descendo: 1 sopro, 1 sugado, 2 sopro, 2 sugado dobrado um tom inteiro, 3 sopro, 3 sugado dobrado um tom inteiro, 3 sugado, 4 sopro.
-    A gaita de blues vive na escala de blues, mas a escala maior comum é a base da qual até esse som de blues se afasta ao dobrar as notas.
-    Duas dessas notas precisam dos dobramentos de um tom inteiro da lição de dobramentos profundos, caindo em Fá e Lá em vez das notas naturais que esses furos soam sem dobrar nada.
-    Toque devagar, prestando atenção em exatamente onde a nota precisa cair — um dobramento raso fica curto e ainda soa como a nota natural por baixo dele.
-    Quando você conseguir ouvir a diferença entre uma nota natural e sua vizinha dobrada, está pronto pra usar essa escala em melodias de verdade, não só neste exercício.
+    Sopre +1 e aspire -1 sem mover os lábios. Ouça a nota subir.
+    Aperte o botão de reprodução. Cada bloco dura quatro segundos. Toque por três segundos e meio e descanse por meio segundo.
+
+    Sopre +2. No mesmo furo, aspire com um bend de um tom (-2''). Depois sopre +3.
+    As duas marcas indicam dois semitons. Em uma gaita em C (dó), a nota com bend é fá, entre mi e sol.
+
+    Faça um bend de um tom em -3''. Continue aspirando e solte o bend até chegar a -3. Termine soprando +4.
+    Essa nota está uma oitava acima da primeira. Repita e siga os blocos na descida.
