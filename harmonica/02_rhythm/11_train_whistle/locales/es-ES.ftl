@@ -1,7 +1,10 @@
-lesson-train-whistle-title = Tren: El Silbato
+lesson-train-whistle-title = El silbato del tren
 lesson-train-whistle-body =
-    Todo chug de tren necesita un silbato — un acorde largo y lastimero de dos notas que corta a través del ritmo del chug.
-    El silbato va en los agujeros 4 y 5 aspirados juntos, sostenido largamente, con un wah trabajado en él — la misma técnica de manos en copa de la lección del wah.
-    En este ejercicio, los coros de chug alternan con un acorde de silbato sostenido — mantén el chug firme, luego abre hacia el silbato y deja que tu mano haga el "wah" mientras sostienes la nota.
-    El silbato necesita tanto el acorde (dos notas sonando juntas) como el pulso de wah a la vez — si uno falla, comprueba que estás sosteniendo ambos agujeros por igual mientras tu mano sigue moviéndose.
-    Esto combina todo lo de los ejercicios de chug con la técnica de hand-wah — una buena señal de que estás listo para llevar ambos a una jam de verdad.
+    Pon el metrónomo a 90. Toca cuatro parejas en los agujeros del 1 al 3.
+    Sopla +1/+2/+3 en cada clic y aspira -1/-2/-3 a mitad de camino hasta el siguiente.
+
+    Pasa a los agujeros 4 y 5. Aspira por los dos a la vez (-4/-5) durante tres segundos.
+    Ahueca la mano derecha detrás de la armónica. Ábrela y ciérrala dos o tres veces por segundo para modular el silbato.
+
+    Descansa un instante tras el silbato. Vuelve a los agujeros del 1 al 3 para tocar cuatro parejas más.
+    Termina con otro silbato en -4/-5. Mantén las dos notas estables mientras la mano hace el efecto wah.

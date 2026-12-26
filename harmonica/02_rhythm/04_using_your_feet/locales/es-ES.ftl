@@ -1,7 +1,10 @@
-lesson-using-your-feet-title = Usar los Pies
+lesson-using-your-feet-title = Marca el pulso con el pie
 lesson-using-your-feet-body =
-    El buen sentido del tiempo no viene de mirar la pantalla — viene de tu cuerpo. Marca el pie en cada tiempo, y deja que ese pulso físico guíe tu forma de tocar en vez de perseguir las notas mientras se deslizan.
-    Antes de empezar, cuenta "1, 2, 3, 4" en voz alta varias veces al tempo del ejercicio, marcando el pie en cada número, hasta que se sienta automático en vez de contado.
-    En este ejercicio, un pulso constante de negras se desliza en el agujero 4 — sigue marcando el pie todo el tiempo, incluso entre notas, y deja que cada soplido/aspirado caiga exactamente en una marca.
-    La ventana de tiempo aquí es más estrecha que en otros ejercicios a propósito: esta lección trata enteramente de caer en el tiempo, no de la nota ni de la técnica.
-    Si vas siempre adelantado o atrasado, no mires el camino de notas — cierra los ojos y sigue solo tu pie.
+    Enciende el metrónomo. Da un toque con el pie en cada clic mientras cuentas del 1 al 4.
+    Prueba dos vueltas con las manos libres. Da toques suaves y regulares.
+
+    Sigue marcando el pulso. En el agujero 4, sopla +4 en los tiempos 1 y 3. Aspira -4 en el 2 y el 4.
+    Empieza cada nota al bajar el pie. Deja un pequeño espacio antes del siguiente toque.
+
+    El ejercicio dura tres compases de cuatro tiempos. Cada compás empieza con +4 y termina con -4.
+    Si te adelantas, sigue marcando el pulso y escucha el siguiente tiempo antes de volver a tocar.

@@ -1,7 +1,10 @@
-lesson-using-your-feet-title = Usando os Pés
+lesson-using-your-feet-title = Marque o tempo com o pé
 lesson-using-your-feet-body =
-    Um bom senso de tempo não vem de olhar pra tela — vem do seu corpo. Bata o pé em cada tempo, e deixe esse pulso físico guiar sua tocada em vez de correr atrás das notas que deslizam na tela.
-    Antes de começar, conte "1, 2, 3, 4" em voz alta algumas vezes no andamento do exercício, batendo o pé em cada número, até ficar automático em vez de contado.
-    Neste exercício, um pulso constante de semínimas desliza no furo 4 — continue batendo o pé o tempo todo, mesmo entre as notas, e deixe cada sopro/sugada cair exatamente numa batida.
-    A janela de tempo aqui é mais apertada que nos outros exercícios de propósito: esta lição é inteiramente sobre cair no tempo, não sobre nota ou técnica.
-    Se estiver sempre adiantado ou atrasado, não olhe pra pista — feche os olhos e siga só o pé.
+    Ligue o metrônomo. Bata o pé uma vez por clique enquanto conta de 1 a 4.
+    Experimente duas voltas com as mãos livres. Bata o pé de leve e mantenha o ritmo.
+
+    Continue batendo o pé. No furo 4, sopre +4 nos tempos 1 e 3. Aspire -4 no 2 e no 4.
+    Comece cada nota quando o pé tocar o chão. Deixe um pequeno espaço antes da próxima batida.
+
+    O exercício dura três compassos de quatro tempos. Cada compasso começa com +4 e termina com -4.
+    Se você se adiantar, continue marcando o tempo com o pé e ouça a próxima batida antes de voltar a tocar.

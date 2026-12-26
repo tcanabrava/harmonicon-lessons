@@ -6,7 +6,8 @@
   "title_key": "lesson-using-your-feet-title",
   "body_key": "lesson-using-your-feet-body",
   "widgets": [
-    { "type": "metronome", "bpm": 90, "beats_per_bar": 4, "feel": "straight" }
+    {"type":"rhythm-pattern","steps":[{"label":"1","accent":true},{"label":"2"},{"label":"3"},{"label":"4"}]},
+    {"type":"metronome","bpm":90,"beats_per_bar":4,"feel":"straight"}
   ],
   "chart": "song/chart.harpchart",
   "prerequisites": [

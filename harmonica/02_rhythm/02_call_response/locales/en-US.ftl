@@ -1,7 +1,10 @@
 lesson-call-response-title = Call and Response
 lesson-call-response-body =
-    This is call-and-response: the game plays a short phrase, then it's your turn to play it back.
-    Listen for the synthesized demo — a run of one, two, then three notes — then echo exactly what you heard, in your own time; the game freezes and waits for you, however long you need.
-    There's no rush and no clock ticking against you here: only the pitch matters, not the timing.
-    If you play the wrong note, nothing bad happens — the game just keeps waiting until you get it, so take another listen in your head and try again.
-    This is the same "hear it, play it" skill you'll use jamming with other musicians: someone plays a lick, you answer it.
+    Listen to the game play one note. That is the call. Wait for it to finish, then echo it on +4.
+    The game waits for your answer. Take a breath and try again if the note stays on the line.
+
+    The next call has two notes. Listen all the way through before you answer.
+    Blow +4 and then +5. Move one hole to the right and listen for the pitch to rise.
+
+    The last call has three notes. Listen first, then play +4, +5 and +6 in order.
+    Keep your breath gentle. If two holes sound at once, narrow the opening between your lips.

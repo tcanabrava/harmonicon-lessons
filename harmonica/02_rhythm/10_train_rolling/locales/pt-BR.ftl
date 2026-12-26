@@ -1,7 +1,10 @@
-lesson-train-rolling-title = Trem: Rolando
+lesson-train-rolling-title = O trem acelera
 lesson-train-rolling-body =
-    Agora o trem sai da estação: o mesmo chug que você acabou de aprender, mas acelerando gradualmente conforme ganha velocidade.
-    Não corra atrás da velocidade — deixe ela crescer naturalmente, do mesmo jeito que um trem de verdade não pula direto pra velocidade máxima.
-    Esta partitura é a primeira do currículo construída sobre um mapa de andamento em vez de um tempo fixo — as notas são posicionadas por tick, e a base realmente acelera embaixo de você.
-    Continue respirando o padrão huff-puff da lição anterior; só o andamento muda, não o formato da sua respiração.
-    Se você ficar pra trás conforme acelera, isso é normal nas primeiras tentativas — o objetivo é ficar solto, não rígido, enquanto o andamento muda.
+    Cubra os furos de 1 a 3. A 70 batidas por minuto, sopre +1/+2/+3 nos números.
+    Aspire -1/-2/-3 em cada &. Mantenha as duas respirações curtas e regulares.
+
+    Ligue o metrônomo. Ao fim de cada compasso de quatro cliques, o andamento sobe cinco batidas por minuto.
+    Mantenha a ordem, primeiro +1/+2/+3 e depois -1/-2/-3. Use menos ar à medida que o ritmo acelerar.
+
+    O exercício dura oito compassos. O último chega a 105 batidas por minuto.
+    Se você se atrasar, continue marcando o tempo e volte a tocar +1/+2/+3 no próximo número.

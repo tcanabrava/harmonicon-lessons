@@ -1,7 +1,10 @@
 lesson-counting-four-title = Counting Four
 lesson-counting-four-body =
-    Every rhythm skill from here on builds on one habit: counting the beat out loud, or at least in your head, while you play.
-    Count "1, 2, 3, 4" steadily with the metronome before you start, and keep counting once the notes begin — don't let the counting stop just because you're playing.
-    In this drill, a note lands on every beat, then only on beats 1 and 3, then only on beat 1 — the gaps get wider, but your internal count should never skip.
-    If you lose the beat, don't guess — stop, restart the count from 1, and come back in on the next downbeat.
-    This is the single most useful habit in this whole curriculum: everything from the 12-bar form to the turnaround depends on always knowing exactly where beat 1 is.
+    Start the metronome at 80. Count “1, 2, 3, 4” with the clicks. Each group of four beats is one bar.
+    Blow a short +4 on every beat. Play four bars like this.
+
+    Keep counting all four beats. For the next four bars, play +4 only on 1 and 3.
+    Stay silent on 2 and 4. Tap your foot on those beats so you can feel the gaps.
+
+    For the last four bars, play +4 only on beat 1. Count 2, 3 and 4 silently.
+    If you lose your place, listen for the stronger click. That is beat 1 of the next bar.

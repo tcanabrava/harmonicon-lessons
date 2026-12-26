@@ -1,8 +1,10 @@
-lesson-improvisation-title = Improvisar sobre el Blues
+lesson-improvisation-title = Improvisar sobre un blues
 lesson-improvisation-body =
-    Ahora toca juntarlo todo: la forma de 12 compases, la escala de blues y tus propias decisiones, tocadas en vivo sobre una jam de verdad.
-    Esta lección abre una Jam Session normal — la rejilla de 12 compases y el mapa de agujeros de tu armónica cambian de color en vivo mientras tocas: dorado significa que tocaste una nota del acorde que suena ahora mismo, verde significa que estás dentro de la escala de blues, ámbar significa que saliste de ella.
-    Esto es 2ª posición: tu armónica en Do toca en el tono de Sol, el clásico esquema cross-harp del blues — el agujero 2 aspirado es tu nota base.
-    No hay una melodía fija que acertar; toca lo que quieras sobre los acordes y deja que tu oído siga el color del mapa de agujeros.
-    Cuando sientas que estás listo para parar, abre el menú de pausa y pulsa "Finish Lesson" — el juego cuenta cuántas de tus notas cayeron dentro de la escala o sobre un tono del acorde y juzga el ejercicio con eso.
-    Apunta a verde y dorado la mayor parte del tiempo; alguna nota ámbar de vez en cuando es normal, hasta expresiva — solo no te quedes ahí.
+    Inicia la sesión y escucha el acompañamiento durante cuatro tiempos. Elige tu propio ritmo.
+    En una armónica en C (do), aspira -2 para tocar G (sol), la nota de reposo. Es la segunda posición. Con otra armónica, sigue el mapa.
+
+    Toca una nota corta, deja un espacio y responde con una nota larga. Prueba a cambiar solo el ritmo.
+    Mira el mapa. El dorado indica una nota del acorde, el verde una de la escala y el ámbar una que queda fuera de ambos.
+
+    Prueba otro ritmo cada vez que vuelvas al compás 1. Intenta que al menos el 80% de las notas sean verdes o doradas.
+    Cuando quieras acabar, pausa el juego y elige «Terminar lección» para ver tu puntuación.

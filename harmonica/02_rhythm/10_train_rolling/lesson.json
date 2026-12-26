@@ -7,14 +7,8 @@
   "title_key": "lesson-train-rolling-title",
   "body_key": "lesson-train-rolling-body",
   "widgets": [
-    {
-      "type": "metronome",
-      "bpm": 70,
-      "tempo_steps": [75, 80, 85, 90, 95, 100, 105, 110],
-      "bars_per_step": 1,
-      "beats_per_bar": 4,
-      "feel": "straight"
-    }
+    {"type":"rhythm-pattern","steps":[{"label":"1","accent":true},{"label":"&"},{"label":"2"},{"label":"&"},{"label":"3"},{"label":"&"},{"label":"4"},{"label":"&"}]},
+    {"type":"metronome","bpm":70,"tempo_steps":[75,80,85,90,95,100,105],"bars_per_step":1,"beats_per_bar":4,"feel":"straight"}
   ],
   "chart": "song/chart.harpchart",
   "prerequisites": [

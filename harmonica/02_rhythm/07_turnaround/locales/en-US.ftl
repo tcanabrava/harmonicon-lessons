@@ -1,7 +1,10 @@
 lesson-turnaround-title = The Turnaround
 lesson-turnaround-body =
-    The turnaround is the last two bars of the 12-bar form — the moment the music tips back toward the top of the next chorus, and the part every blues player has to feel coming.
-    This drill rests through almost the entire form on purpose: there is nothing to play until bar 12, so the only way to land it is to keep counting silently the whole way through.
-    When bar 12 arrives, play the V chord's root; then, right at the top of the next chorus, play the I chord's root — that's the turnaround resolving home.
-    If you play into the silence before bar 12, you lost count somewhere earlier — there's no note to chase there, only the beat to keep.
-    This is the same landing you'll need to hear in real jams: the turnaround is often the one moment where a whole band lines back up together.
+    The last two bars lead back to the start. This is the turnaround.
+    Start the metronome and follow the grid. Count four clicks per box. Stay silent through bar 11.
+
+    Find bar 12 in the bottom right corner. On its first beat, draw -4 and hold for two seconds.
+    Leave a short gap to move to hole 2. Keep counting until the grid returns to the top left.
+
+    As bar 1 starts again, draw -2. Listen for the feeling of coming home.
+    In the drill you play just those two notes. Practise counting the long silence before you start.

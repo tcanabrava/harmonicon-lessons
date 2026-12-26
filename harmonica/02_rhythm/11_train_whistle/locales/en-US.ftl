@@ -1,7 +1,10 @@
-lesson-train-whistle-title = Train: The Whistle
+lesson-train-whistle-title = The Train Whistle
 lesson-train-whistle-body =
-    Every train chug needs a whistle — a long, wailing two-note chord that cuts through the chugging rhythm.
-    The whistle sits on holes 4 and 5 draw together, held long, with a wah worked into it — the same hand-cupping technique from the wah lesson.
-    In this drill, chug choruses alternate with a held whistle chord — keep the chug steady, then open into the whistle and let your hand do the "wah" while you hold the note.
-    The whistle needs both the chord (two notes sounding together) and the wah pulse at once — if one drops out, check that you're holding both holes evenly while your hand keeps moving.
-    This combines everything from the chugging drills with the hand-wah technique — a good sign you're ready to bring both into a real jam.
+    Start the metronome at 90. Play four pairs on holes 1 to 3.
+    Blow +1/+2/+3 on each click and draw -1/-2/-3 halfway to the next click.
+
+    Move to holes 4 and 5. Draw through both together (-4/-5) for three seconds.
+    Cup your right hand behind the harmonica. Open and close it two or three times per second to make the whistle wobble.
+
+    Give yourself a short rest after the whistle. Return to holes 1 to 3 for four more pairs.
+    Finish with another -4/-5 whistle. Keep both notes steady while your hand makes the wah sound.

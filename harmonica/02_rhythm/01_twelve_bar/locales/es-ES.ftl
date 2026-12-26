@@ -1,7 +1,10 @@
-lesson-twelve-bar-title = Leer la Rejilla del Blues de 12 Compases
+lesson-twelve-bar-title = La cuadrícula de blues de 12 compases
 lesson-twelve-bar-body =
-    Casi toda canción de blues sigue el mismo ciclo de 12 compases — aprende a leerlo una vez y podrás seguir cualquier jam de blues del planeta.
-    Cada celda de la rejilla es un compás de cuatro tiempos. Los números romanos nombran los acordes: I es el acorde de casa, IV el viaje intermedio, V la tensión del regreso.
-    El esquema clásico: cuatro compases de I, dos de IV, dos de I, uno de V, uno de IV y dos compases finales de I (el último suele cambiarse a V para lanzar el siguiente chorus — el "turnaround").
-    Cuéntalo en voz alta: "UN dos tres cuatro, DOS dos tres cuatro..." — doce compases, y el ciclo vuelve a empezar.
-    Verás esta rejilla en vivo en la Jam Session, donde el compás actual se ilumina mientras suena la base. Después de esta lección, abre una Jam Session y solo mira pasar unos ciclos, contando, antes de tocar una sola nota.
+    Cada casilla es un compás de cuatro tiempos. Empieza en la 1 y cuenta «1, 2, 3, 4». Avanza con la flecha derecha.
+    Lee cada fila de izquierda a derecha. El número indica el compás y la letra nombra el acorde.
+
+    La primera fila tiene cuatro compases de G (sol). Es el acorde principal, también llamado I.
+    En la segunda fila, cuenta dos compases de C (do, IV) y dos de G. Sigue contando aunque se repita la letra.
+
+    Lee la última fila en voz alta. D (re, V), C, G y otra vez D. Cuenta cuatro tiempos por acorde.
+    Avanza desde el compás 12 para volver a G en el compás 1. Acabas de dar una vuelta completa.

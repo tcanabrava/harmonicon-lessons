@@ -1,7 +1,10 @@
-lesson-train-rolling-title = Tren: Rodando
+lesson-train-rolling-title = El tren acelera
 lesson-train-rolling-body =
-    Ahora el tren sale de la estación: el mismo chug que acabas de aprender, pero acelerando gradualmente mientras coge velocidad.
-    No persigas la velocidad — deja que crezca naturalmente, igual que un tren de verdad no salta directamente a máxima velocidad.
-    Esta partitura es la primera del currículo construida sobre un mapa de tempo en vez de un tempo fijo — las notas están posicionadas por tick, y la base realmente acelera bajo tus pies.
-    Sigue respirando el patrón juf-paf de la lección anterior; solo cambia el tempo, no la forma de tu respiración.
-    Si te quedas atrás mientras acelera, es normal en tus primeros intentos — el objetivo es mantenerte suelto, no rígido, mientras el tempo cambia.
+    Cubre los agujeros del 1 al 3. A 70 pulsos por minuto, sopla +1/+2/+3 en los números.
+    Aspira -1/-2/-3 en cada &. Mantén las dos respiraciones cortas y regulares.
+
+    Enciende el metrónomo. Al terminar cada compás de cuatro clics, el ritmo sube cinco pulsos por minuto.
+    Mantén el orden, primero +1/+2/+3 y luego -1/-2/-3. Usa menos aire al acelerar.
+
+    El ejercicio dura ocho compases. El último llega a 105 pulsos por minuto.
+    Si te quedas atrás, sigue marcando el pulso y vuelve a entrar con +1/+2/+3 en el siguiente número.

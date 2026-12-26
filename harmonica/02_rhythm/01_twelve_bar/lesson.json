@@ -5,6 +5,8 @@
   "track": "form",
   "title_key": "lesson-twelve-bar-title",
   "body_key": "lesson-twelve-bar-body",
-  "widgets": [{ "type": "twelve-bar-grid", "key": "C" }],
+  "widgets": [
+    {"type":"twelve-bar-grid","key":"G"}
+  ],
   "prerequisites": ["counting-four"]
 }

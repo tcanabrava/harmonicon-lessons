@@ -5,7 +5,10 @@
   "track": "time",
   "title_key": "lesson-counting-four-title",
   "body_key": "lesson-counting-four-body",
-  "widgets": [{ "type": "metronome", "bpm": 72, "beats_per_bar": 4, "feel": "straight" }],
+  "widgets": [
+    {"type":"rhythm-pattern","steps":[{"label":"1","accent":true},{"label":"2"},{"label":"3"},{"label":"4"}]},
+    {"type":"metronome","bpm":80,"beats_per_bar":4,"feel":"straight"}
+  ],
   "prerequisites": ["single-note"],
   "chart": "song/chart.harpchart",
   "pass_criteria": {

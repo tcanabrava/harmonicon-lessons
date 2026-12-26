@@ -1,7 +1,10 @@
-lesson-train-chug-title = Trem: O Chug
+lesson-train-chug-title = O ritmo do trem
 lesson-train-chug-body =
-    O chug é o clássico som de trem da gaita — e secretamente um exercício de ritmo e controle de respiração disfarçado.
-    Alterne um acorde soprado e um acorde sugado nos furos 1-2-3, firme e uniforme, como uma locomotiva lenta ganhando vapor.
-    Respire o ritmo em vez de usar a língua: deixe a própria respiração fazer "huft... puft... huft... puft", não uma língua batendo pra ligar e desligar.
-    Neste exercício, o acorde alterna em colcheias constantes num andamento lento e paciente — todas as notas de cada acorde precisam soar juntas pra contar.
-    Se só parte do acorde registrar, abra a embocadura de forma uniforme nos três furos em vez de apertar mais de um lado.
+    Cubra os furos 1, 2 e 3. Sopre de leve pelos três ao mesmo tempo (+1/+2/+3).
+    Sem mexer os lábios, aspire pelos mesmos furos (-1/-2/-3). Ouça o acorde completo nas duas direções.
+
+    Ajuste o metrônomo para 70. Sopre +1/+2/+3 em cada número. Aspire -1/-2/-3 no sinal & entre dois cliques.
+    Deixe a mudança de direção do ar marcar o ritmo. Relaxe a língua.
+
+    Toque dois compassos, oito pares no total. Comece cada par com +1/+2/+3 e termine com -1/-2/-3.
+    Se faltar uma nota, abra um pouco mais os lábios para que os três furos soem juntos.

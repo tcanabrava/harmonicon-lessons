@@ -1,7 +1,10 @@
-lesson-train-chug-title = Tren: El Chug
+lesson-train-chug-title = El ritmo del tren
 lesson-train-chug-body =
-    El chug es el clásico sonido de tren de la armónica — y en secreto un ejercicio de ritmo y control de la respiración disfrazado.
-    Alterna un acorde soplado y un acorde aspirado en los agujeros 1-2-3, firme y uniforme, como una locomotora lenta ganando vapor.
-    Respira el ritmo en vez de usar la lengua: deja que la propia respiración haga "juf... paf... juf... paf", no una lengua golpeando para encender y apagar.
-    En este ejercicio, el acorde alterna en corcheas constantes a un tempo lento y paciente — todas las notas de cada acorde necesitan sonar juntas para que cuente.
-    Si solo registra parte del acorde, abre la embocadura de forma uniforme en los tres agujeros en vez de apretar más de un lado.
+    Cubre los agujeros 1, 2 y 3. Sopla suavemente por los tres a la vez (+1/+2/+3).
+    Sin mover los labios, aspira por los mismos agujeros (-1/-2/-3). Escucha el acorde completo en ambos sentidos.
+
+    Pon el metrónomo a 70. Sopla +1/+2/+3 en cada número. Aspira -1/-2/-3 en el signo & entre dos clics.
+    Deja que el cambio de aire marque el ritmo. Relaja la lengua.
+
+    Toca dos compases, ocho parejas en total. Empieza cada pareja con +1/+2/+3 y termina con -1/-2/-3.
+    Si falta una nota, abre un poco más los labios para que suenen los tres agujeros.

@@ -1,7 +1,10 @@
 lesson-twelve-bar-title = Reading the 12-Bar Blues Grid
 lesson-twelve-bar-body =
-    Nearly every blues song follows the same 12-bar cycle — learn to read it once and you can follow along with any blues jam on the planet.
-    Each cell in the grid is one bar of four beats. The Roman numerals name the chords: I is the home chord, IV the middle voyage, V the turnaround tension.
-    The classic layout: four bars of I, two bars of IV, two bars of I, one bar of V, one of IV, and two final bars of I (the last often swaps to V to launch the next chorus — the "turnaround").
-    Count it out loud: "ONE two three four, TWO two three four..." — twelve bars, then the cycle repeats.
-    You'll see this grid live in Jam Session, where the current bar lights up as the backing plays. Open a Jam Session afterwards and just watch a few cycles go by, counting along, before you play a single note.
+    Each box is a bar of four beats. Start at box 1 and count “1, 2, 3, 4”. Use the right arrow to move one box.
+    Read across each row. The number tells you the bar and the letter names the chord.
+
+    The first row has four bars of G. This is the home chord, also called I.
+    On the second row, count two bars of C (IV), then two bars of G. Keep counting even when the letter stays the same.
+
+    Read the last row aloud. D (V), C, G, then D again. Give each chord four beats.
+    Step right from bar 12 to return to G in bar 1. One trip around the grid is a chorus.

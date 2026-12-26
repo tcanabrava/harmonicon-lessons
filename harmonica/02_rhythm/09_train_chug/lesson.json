@@ -7,8 +7,8 @@
   "title_key": "lesson-train-chug-title",
   "body_key": "lesson-train-chug-body",
   "widgets": [
-    {"type":"rhythm-pattern","steps":[{"label":"Huff +123","accent":true},{"label":"Puff -123"},{"label":"Huff +123","accent":true},{"label":"Puff -123"}]},
-    { "type": "metronome", "bpm": 70, "beats_per_bar": 4, "feel": "straight" }
+    {"type":"rhythm-pattern","steps":[{"label":"1","accent":true},{"label":"&"},{"label":"2"},{"label":"&"},{"label":"3"},{"label":"&"},{"label":"4"},{"label":"&"}]},
+    {"type":"metronome","bpm":70,"beats_per_bar":4,"feel":"straight"}
   ],
   "chart": "song/chart.harpchart",
   "prerequisites": [

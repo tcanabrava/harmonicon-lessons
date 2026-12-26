@@ -1,7 +1,10 @@
-lesson-call-response-title = Llamada y Respuesta
+lesson-call-response-title = Llamada y respuesta
 lesson-call-response-body =
-    Esto es llamada y respuesta: el juego toca una frase corta, y luego es tu turno de tocarla de vuelta.
-    Escucha la demo sintetizada — una serie de una, dos, y luego tres notas — y repite exactamente lo que oíste, a tu propio ritmo; el juego se congela y te espera, el tiempo que necesites.
-    Aquí no hay prisa ni reloj corriendo en tu contra: solo importa la nota, no el tiempo.
-    Si tocas la nota equivocada, no pasa nada — el juego solo sigue esperando hasta que aciertes, así que escúchala de nuevo en tu cabeza e inténtalo otra vez.
-    Esta es la misma habilidad de "escuchar y tocar" que usarás improvisando con otros músicos: alguien toca una frase, tú respondes.
+    Escucha la primera nota del juego. Esa es la llamada. Espera a que termine y responde con +4.
+    El juego espera tu respuesta. Si la nota sigue en la línea, respira y vuelve a intentarlo.
+
+    La siguiente llamada tiene dos notas. Escúchala entera antes de responder.
+    Sopla +4 y luego +5. Avanza un agujero hacia la derecha y escucha cómo sube la nota.
+
+    La última llamada tiene tres notas. Escucha primero y luego toca +4, +5 y +6 en orden.
+    Sopla suavemente. Si suenan dos agujeros a la vez, reduce la abertura entre los labios.
