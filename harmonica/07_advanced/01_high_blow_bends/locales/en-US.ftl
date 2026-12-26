@@ -1,5 +1,13 @@
 lesson-high-blow-bends-title = High Blow Bends: Holes 8–10
 lesson-high-blow-bends-body =
-    The bend changes direction in the high register: holes 8, 9, and 10 bend on the blow note. Begin with hole 8. Hold a steady 8 blow, then make the space in your mouth smaller and raise the middle of your tongue until the pitch drops one semitone. Keep the air even; extra force makes control harder.
+    Blow +8 softly. Raise the middle of your tongue a little to play +8'.
+    One mark lowers the pitch by half a step. Keep the air steady.
 
-    Repeat the same half-step motion on 9 and 10. Hole 10 can also descend a whole step, so the exercise gives that target extra room. Hear the unbent note first, move deliberately to the bent pitch, and return without a new attack. The final phrase connects the three holes into music rather than treating each bend as an isolated effect.
+    Blow +9, then bend to +9'. Listen for the same small drop.
+    Each box lasts two seconds. Play for a second and a half, then rest.
+
+    Blow +10, then step down to +10' and +10''.
+    Two marks mean a whole step. Rest for two and a half seconds here in the drill.
+
+    Blow +10, +10', +9, +9', +8 and +8'. Each hole gets a pair.
+    Start a note every second. Hold the final bend for a second and a half in the drill.

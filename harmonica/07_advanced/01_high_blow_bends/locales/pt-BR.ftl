@@ -1,5 +1,13 @@
 lesson-high-blow-bends-title = Bends soprados agudos: furos 8–10
 lesson-high-blow-bends-body =
-    O bend muda de direção no registro agudo: os furos 8, 9 e 10 fazem bend na nota soprada. Comece no 8. Sustente o 8 soprado, diminua o espaço dentro da boca e eleve o meio da língua até a altura cair meio tom. Mantenha o ar uniforme; soprar com mais força dificulta o controle.
+    Sopre +8 de leve. Eleve um pouco o meio da língua para tocar +8'.
+    Uma marca baixa a nota em meio tom. Mantenha o ar constante.
 
-    Repita o mesmo movimento de meio tom nos furos 9 e 10. O furo 10 também pode descer um tom inteiro, por isso o exercício dá mais tempo a esse alvo. Ouça primeiro a nota natural, vá deliberadamente até a nota com bend e volte sem um novo ataque. A frase final conecta os três furos de forma musical.
+    Sopre +9 e desça até +9'. Ouça a mesma queda de meio tom.
+    Cada bloco dura dois segundos. Toque por um segundo e meio e descanse.
+
+    Sopre +10 e desça em etapas para +10' e +10''.
+    Duas marcas indicam um tom inteiro. No exercício, descanse dois segundos e meio após o bend mais profundo.
+
+    Sopre +10, +10', +9, +9', +8 e +8'. Toque um par por furo.
+    Toque uma nota por segundo. Segure o último bend por um segundo e meio.

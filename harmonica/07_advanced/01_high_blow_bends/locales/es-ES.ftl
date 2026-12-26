@@ -1,5 +1,13 @@
 lesson-high-blow-bends-title = Bends soplados agudos: agujeros 8–10
 lesson-high-blow-bends-body =
-    El bend cambia de dirección en el registro agudo: los agujeros 8, 9 y 10 se doblan al soplar. Empieza con el 8. Mantén un 8 soplado estable, reduce el espacio dentro de la boca y eleva el centro de la lengua hasta bajar medio tono. Mantén el aire uniforme; soplar con más fuerza dificulta el control.
+    Sopla +8 con suavidad. Eleva un poco el centro de la lengua para tocar +8'.
+    Una marca baja la nota medio tono. Mantén el aire constante.
 
-    Repite el mismo movimiento de medio tono en 9 y 10. El agujero 10 también puede bajar un tono entero, por eso el ejercicio deja más tiempo para ese objetivo. Escucha primero la nota natural, muévete con intención a la nota doblada y vuelve sin un nuevo ataque. La frase final conecta los tres agujeros musicalmente.
+    Sopla +9 y baja a +9'. Escucha el mismo descenso de medio tono.
+    Cada casilla dura dos segundos. Toca un segundo y medio y descansa.
+
+    Sopla +10 y baja por pasos a +10' y +10''.
+    Dos marcas indican un tono entero. En el ejercicio, descansa dos segundos y medio tras el último bend del grupo.
+
+    Sopla +10, +10', +9, +9', +8 y +8'. Toca un par por agujero.
+    Toca una nota por segundo. Mantén el último bend un segundo y medio.
