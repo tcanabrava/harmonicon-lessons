@@ -1,7 +1,10 @@
-lesson-hand-wah-title = La Forma de las Manos y el Wah
+lesson-hand-wah-title = El efecto wah con las manos
 lesson-hand-wah-body =
-    Tus manos son el control de timbre de la armónica. Ahuécalas detrás del instrumento formando una cámara de aire sellada, y abre y cierra el sello para que "hable": "ua".
-    Sujeta la armónica entre el pulgar y el índice de una mano, y sella la otra mano detrás, como una almeja.
-    Copa cerrada = sonido oscuro, apagado. Copa abierta = brillante y fuerte. Abrir la copa rítmicamente mientras suena una nota produce el clásico wah-wah.
-    En este ejercicio, sostén cada nota con firmeza y abre-y-cierra la copa unas dos veces por segundo — el juego escucha ese pulso en tu sonido.
-    Mantén la respiración constante; solo se mueven las manos. Si no registra nada, aprieta el sello de la copa — casi todo el efecto vive en el último centímetro del cierre.
+    Sujeta la armónica con las notas graves a tu izquierda. Apoya el índice izquierdo a lo largo de la parte superior y el pulgar debajo.
+    Deja libres los agujeros para mover los labios por la parte delantera.
+
+    Ahueca la mano derecha contra la izquierda detrás de la armónica. Aspira suavemente por el agujero 2 (-2).
+    Abre un poco la mano derecha. ¿Oyes cómo el sonido apagado se vuelve brillante? Ciérrala para hacer «wah».
+
+    Mantén constante el flujo de aire. Solo se mueve la mano derecha.
+    A 60 BPM, abre y cierra la mano dos veces por clic. En el ejercicio, mantén ese pulso tanto en -2 como en +4.

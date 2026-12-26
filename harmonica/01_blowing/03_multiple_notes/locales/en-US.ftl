@@ -1,8 +1,10 @@
-lesson-multiple-notes-title = Playing Multiple Notes at Once
+lesson-multiple-notes-title = Playing Three Notes Together
 lesson-multiple-notes-body =
-    A single note isn't the only target — some blues shots deliberately sound two or three holes together as a chord.
-    Widen your embouchure to cover the holes you want and none beyond them; the same breath control that gave you one clean note now gives you a controlled group of them.
-    Blow chords sit on adjacent holes: holes 1-2-3 blown together ring out a bright C major triad.
-    Draw chords work the same way: holes 2-3-4 drawn together ring out a G major triad.
-    In this drill, chord shots scroll toward the hit line — the game listens for every note of the chord sounding at the same instant, not one after another.
-    If only part of the chord registers, you're probably not covering all the holes evenly; widen the embouchure a touch rather than blowing harder.
+    Cover holes 1, 2 and 3 with your lips. Blow gently through all three at once.
+    +1/+2/+3 means one breath for all three holes. The slashes join the notes into a chord.
+
+    Slide one hole to the right. Keep your lips just as wide and breathe in through holes 2, 3 and 4 together.
+    For -2/-3/-4, listen for all three notes to start together. If one is missing, adjust your lips a little.
+
+    Move to holes 4, 5 and 6. Blow through all three together for +4/+5/+6.
+    Try the pattern below. Play each chord twice and use the quiet gaps to move to the next group.

@@ -1,7 +1,10 @@
-lesson-breathing-title = Respiración y Notas Largas
+lesson-breathing-title = Respiración y notas largas
 lesson-breathing-body =
-    Las notas largas y estables son la base sobre la que se construye todo lo demás — antes de los bends, el vibrato o los licks rápidos, tu aire necesita estar calmado y controlado.
-    Respira desde el diafragma, no desde el pecho: deja que el vientre se expanda al inhalar, y mantén los hombros relajados y quietos.
-    En este ejercicio, los agujeros 1 al 4 (soplado y aspirado) se sostienen de tres a cuatro tiempos cada uno — respira a través de la armónica, no empujes el aire.
-    Una nota temblorosa o que se escapa no puntúa como limpia; una nota firme y estable sí, incluso a bajo volumen.
-    Si te quedas sin aire a mitad de la nota, estás usando más del que necesitas — relájate y deja que la armónica haga menos esfuerzo por más sonido.
+    Relaja los hombros. Coloca los labios alrededor del agujero 1 y sopla suavemente para tocar +1.
+    Mantén el sonido estable. Si te quedas sin aire, toca más suave y usa menos aire.
+
+    Quédate en el agujero 1. Haz una pausa breve y aspira por el mismo agujero para tocar -1.
+    Deja que se expanda el abdomen. Busca un sonido suave y uniforme en ambas direcciones.
+
+    Pasa al agujero 2. Toca +2 y luego -2. Repite en los agujeros 3 y 4.
+    Inicia el patrón de abajo. Cada casilla dura cuatro tiempos. Mantén la nota durante tres tiempos y medio y descansa medio tiempo.

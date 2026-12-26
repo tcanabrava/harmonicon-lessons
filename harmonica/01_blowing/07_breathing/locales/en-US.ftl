@@ -1,7 +1,10 @@
 lesson-breathing-title = Breathing and Long Tones
 lesson-breathing-body =
-    Long, steady tones are the foundation everything else builds on — before bends, vibrato or fast licks, your air needs to be calm and controlled.
-    Breathe from your diaphragm, not your chest: let your belly expand as you inhale, and keep your shoulders relaxed and still.
-    In this drill, holes 1 through 4 (both blow and draw) hold for three to four beats each — breathe through the harp, don't push.
-    A wavering or leaky tone won't score as clean; a steady, unwavering one will, even at a quiet volume.
-    If you run out of air mid-note, you're using more than you need — back off and let the harmonica do less work for more sound.
+    Relax your shoulders. Put your lips around hole 1 and blow gently for +1.
+    Hold the sound steady. If you run out of air, try a quieter note with less air.
+
+    Stay on hole 1. Pause briefly, then breathe in through the same hole for -1.
+    Let your belly expand. Aim for the same soft, even sound in both directions.
+
+    Move to hole 2. Play +2 and then -2. Repeat on holes 3 and 4.
+    Start the pattern below. Each box lasts four beats. Hold the note for three and a half beats, then rest for half a beat.

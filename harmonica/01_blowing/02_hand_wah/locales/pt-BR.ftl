@@ -1,7 +1,10 @@
-lesson-hand-wah-title = O Formato das Mãos e o Wah
+lesson-hand-wah-title = O efeito wah com as mãos
 lesson-hand-wah-body =
-    Suas mãos são o controle de timbre da gaita. Feche-as em concha atrás do instrumento formando uma câmara de ar vedada, e abra e feche a vedação para ela "falar": "uá".
-    Segure a gaita entre o polegar e o indicador de uma mão, e vede a outra mão atrás, como uma concha.
-    Concha fechada = som escuro, abafado. Concha aberta = claro e forte. Abrir a concha em ritmo enquanto a nota soa produz o clássico wah-wah.
-    Neste exercício, sustente cada nota com firmeza e abra-e-feche a concha cerca de duas vezes por segundo — o jogo escuta esse pulso no seu som.
-    Mantenha o sopro constante; só as mãos se movem. Se nada registrar, aperte a vedação da concha — quase todo o efeito mora no último centímetro do fechamento.
+    Segure a gaita com as notas graves à esquerda. Apoie o indicador esquerdo ao longo da parte de cima e o polegar por baixo.
+    Deixe os furos livres para deslizar os lábios pela frente da gaita.
+
+    Junte a mão direita à esquerda em concha atrás da gaita. Aspire de leve pelo furo 2 (-2).
+    Abra um pouco a mão direita. Percebeu como o som abafado ficou mais brilhante? Feche a mão de novo para fazer “uá”.
+
+    Mantenha o fluxo de ar constante. Mova só a mão direita.
+    A 60 BPM, abra e feche a mão duas vezes por clique. No exercício, mantenha esse pulso tanto em -2 quanto em +4.
