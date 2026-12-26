@@ -1,6 +1,10 @@
 lesson-hole-jumps-title = Saltando Entre Furos
 lesson-hole-jumps-body =
-    Mover dois ou três furos não é o mesmo que ir ao furo vizinho: é preciso interromper o fluxo de ar, mover e recomeçar.
-    Deslizar faz soar todos os furos do caminho, e um salto limpo vira um borrão. Pare o ar por um instante enquanto se move — uma pausa mínima incomoda muito menos que um borrão.
-    Este exercício salta entre os furos de referência, todos dó, então um pouso errado fica evidente assim que você o ouve.
-    Se cair no furo vizinho, não corrija deslizando. Pare e coloque a nota de novo.
+    Sopre +4, salte para +7 e volte para +4. Conte dois tempos por nota.
+    Corte o ar por um instante antes de mudar de furo. Ouça o silêncio entre as notas.
+
+    Comece no grave com +1. Sopre +4 e depois +7. Os dois saltos são iguais.
+    Se ouvir uma nota a mais, pare e repita o salto sem soltar ar durante o movimento.
+
+    Sopre +10 de leve e desça por +7 até +4.
+    Toque as três partes. A primeira e a última nota devem soar iguais. Deu para ouvir algum furo no caminho?

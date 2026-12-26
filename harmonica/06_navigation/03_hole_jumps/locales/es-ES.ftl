@@ -1,6 +1,10 @@
 lesson-hole-jumps-title = Saltar Entre Agujeros
 lesson-hole-jumps-body =
-    Moverse dos o tres agujeros no es lo mismo que ir al de al lado: hay que cortar el aire, moverse y volver a empezar.
-    Deslizarse hace sonar todos los agujeros intermedios, y un salto limpio se convierte en un borrón. Corta el aire un instante mientras te mueves — un hueco mínimo se nota mucho menos que un borrón.
-    Este ejercicio salta entre los agujeros de referencia, todos do, así que un aterrizaje erróneo se oye al momento.
-    Si caes en el agujero contiguo, no lo corrijas deslizando. Para y coloca la nota otra vez.
+    Sopla +4, salta a +7 y vuelve a +4. Cuenta dos pulsos por nota.
+    Corta el aire un instante antes de moverte. Escucha el silencio entre las notas.
+
+    Empieza abajo con +1. Sopla +4 y luego +7. Los dos saltos son iguales.
+    Si oyes una nota de más, para y repite el salto sin soltar aire durante el movimiento.
+
+    Sopla +10 con suavidad y baja por +7 hasta +4.
+    Une las tres partes. ¿Suenan igual la primera y la última nota?

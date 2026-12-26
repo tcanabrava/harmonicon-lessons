@@ -1,6 +1,7 @@
 lesson-landmarks-title = Landmarks: Holes 1, 4, 7 and 10
 lesson-landmarks-body =
-    The harmonica has no frets and you can't see it while you play, so you navigate by feel and by sound.
-    On a C harp, blow 1, 4, 7 and 10 are all C — the same note, an octave apart each time. Learn those four and you always know where you are.
-    Slide along the harmonica rather than lifting it away: the corners of your mouth stay in contact, so you can count holes by touch.
-    This drill walks up the four landmarks and back down. Don't hurry — check each note against the one before it and listen for the octave.
+    Find hole 1 at the low end. Blow +1, +4, +7 and +10. On a C harmonica, each note is a C, one octave higher each time.
+    Press play. Count two beats per box and pause your breath just before each move.
+
+    Come back down with +7, +4 and +1. Keep your lips on the harmonica so you can feel the holes go by.
+    Start the drill. Go up and down twice. On the second climb, try to find each hole by touch.

@@ -1,6 +1,10 @@
 lesson-low-register-title = The Low Register: Holes 1 to 3
 lesson-low-register-body =
-    The low end is darker and fuller, and less forgiving: the reeds are longer, so they want slower, warmer air and take a moment longer to speak.
-    Rushing them gives you a choked note, or nothing at all. Drop your jaw and think "oh" rather than "ee".
-    This drill climbs C D E G B C. It takes the G from draw 2 rather than blow 3 — both give the same pitch on a C harp, and picking one keeps every note of the drill distinct.
-    Keep the air slow. If a note stalls, back off rather than pushing harder.
+    Relax your jaw as if saying “oh”. Blow +1, draw -1, then blow +2 and draw -2.
+    Use slow, steady air. If a low note sticks, try again with less force.
+
+    Draw -3, blow +4, then draw -3 again. Keep the same mouth shape as you move.
+    Listen for the small rise to hole 4 and the step back down.
+
+    Draw -2, blow +2, draw -1 and blow +1. Let the last note ring.
+    In this drill, draw on hole 2 both ways. It gives the same pitch as blowing on hole 3.

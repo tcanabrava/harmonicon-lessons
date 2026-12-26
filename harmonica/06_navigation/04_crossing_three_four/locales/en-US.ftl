@@ -1,6 +1,7 @@
 lesson-crossing-three-four-title = Crossing Holes 3 and 4
 lesson-crossing-three-four-body =
-    Hole 3 to hole 4 is the seam between the low and middle registers, and the first place the harmonica stops feeling regular.
-    Going up you play G, B, C, D — but the gap from G to B is wider than the steps around it, which makes the move feel further than it is.
-    Keep your mouth position identical and let the harmonica do the moving. Most players over-travel here and land on hole 5.
-    Play it up and down until the size of the move stops surprising you.
+    Blow +3 and draw -3. Move just one hole to blow +4 and draw -4.
+    Listen to the big jump on hole 3. The next step in pitch is much smaller, even though you move the harmonica.
+
+    Stay on hole 4 to blow +4. Move back one hole, draw -3 and blow +3.
+    The drill repeats the run. Play the last note again to start the second pass.

@@ -1,6 +1,10 @@
 lesson-middle-register-title = El Registro Medio: Agujeros 4 a 6
 lesson-middle-register-body =
-    Los agujeros 4 a 6 son donde vive la mayoría de las melodías, y donde la armónica se comporta de forma más sencilla: soplar y aspirar se alternan formando do re mi fa sol la.
-    Es el registro que conviene automatizar primero — todo lo demás se mide a partir de él.
-    Mantén el aire suave y constante. Una nota del registro medio necesita mucho menos aire del que suele darle un principiante.
-    Tócalo subiendo y bajando. El giro de arriba es donde se pierde el hilo, así que ve despacio.
+    Sopla +4 y aspira -4. Avanza un agujero y repite con +5 y -5.
+    Toca una nota por pulso. Termina las dos notas de cada agujero antes de moverte.
+
+    Quédate en el agujero 6 para dar la vuelta. Sopla +6, aspira -6 y vuelve a soplar +6.
+    Escucha cómo la nota del centro suena más aguda que las otras dos.
+
+    Vuelve al agujero 5. Aspira -5, sopla +5, luego aspira -4 y sopla +4.
+    Une las tres partes. ¿Terminas en la misma nota con la que empezaste?
