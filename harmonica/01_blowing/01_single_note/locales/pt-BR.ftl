@@ -1,8 +1,10 @@
-lesson-single-note-title = Tocando uma Nota Só
+lesson-single-note-title = Tocando uma nota só
 lesson-single-note-body =
-    O maior obstáculo do iniciante na gaita: tirar uma nota limpa em vez de um acorde de vizinhas.
-    Faça bico como se fosse assobiar, ou diga a sílaba "tu" — a abertura deve ser pouco maior que um furo.
-    Relaxe: a gaita entra fundo entre os lábios, apoiada na parte interna úmida, não presa pela borda seca.
-    Incline o fundo da gaita levemente para cima e deixe o queixo cair, para o ar sair lento e quente, vindo da barriga.
-    Neste exercício, notas longas nos furos 4, 5 e 6 deslizam até a linha de acerto. Sopre cada uma com calma — não importa o volume, importa a pureza.
-    Se ouvir duas notas ao mesmo tempo, não force: estreite um pouco a abertura e desacelere o sopro.
+    Encontre o furo 4. O número indica onde colocar os lábios.
+    Para +4, sopre de leve pelo furo 4. Para -4, puxe o ar pelo mesmo furo. Esse movimento se chama aspirar.
+
+    Diga “tu” e apoie a gaita na parte macia de dentro dos lábios. Relaxe o queixo e levante um pouco a parte de trás da gaita.
+    Tente tocar +4 de novo. Se ouvir duas notas, feche um pouco mais os lábios e diminua o fluxo de ar.
+
+    Experimente o padrão abaixo nos furos 4, 5 e 6. Respire de leve ao passar de um furo para outro.
+    Ao iniciar a lição, toque cada nota quando ela chegar à linha e segure até o fim da barra colorida.
