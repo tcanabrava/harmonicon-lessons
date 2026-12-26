@@ -1,7 +1,10 @@
-lesson-ii-v-i-chord-tones-title = Notas do Acorde ii-V-I
+lesson-ii-v-i-chord-tones-title = Notas dos acordes no ii–V–I
 lesson-ii-v-i-chord-tones-body =
-    A cadência central do vocabulário de jazz: um acorde ii menor com sétima, um acorde V dominante com sétima, e um acorde I maior com sétima, cada um arpejado por vez — Dm7, depois G7, depois Cmaj7.
-    Duas dessas notas precisam dos dobramentos de um tom inteiro da lição de dobramentos profundos (2 sugado dobrado pro Fá, 3 sugado dobrado pro Lá) — os mesmos dobramentos que você já usou na escala maior, agora aplicados pra desenhar um acorde em vez de uma escala.
-    Repare como cada arpejo tem seu próprio caráter: Dm7 soa em suspenso, G7 puxa em direção à resolução, e Cmaj7 finalmente chega em casa — esse puxão é o ponto inteiro dessa cadência.
-    Essa é a espinha dorsal harmônica por baixo de uma quantidade enorme do repertório de jazz; assim que essas três formas estiverem sob seus dedos, você vai começar a ouvir esse mesmo movimento ii-V-I em todo lugar.
-    Toque devagar no começo, focando em cair limpo em cada nota do acorde em vez de correr pelas mudanças.
+    Toque Dm7 uma nota por vez. Aspire -1, faça um bend de um tom em -2'' e -3'' e sopre +4.
+    Na gaita em C (dó), você ouve ré, fá, lá e dó. Segure cada nota por três segundos e meio e descanse por meio segundo.
+
+    Para G7, sopre +3 e aspire -3, -4 e -5. Toque as três notas aspiradas sem bend.
+    Ouça a última nota. Tente cantar a nota que você espera ouvir em seguida.
+
+    Para Cmaj7, sopre +4, +5 e +6 e depois aspire -7. Perceba o repouso ao chegar à primeira nota desse acorde.
+    Inicie o exercício para juntar os acordes. Em dó, Dm7, G7 e Cmaj7 são os acordes ii, V e I.

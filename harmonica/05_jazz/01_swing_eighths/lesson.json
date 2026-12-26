@@ -6,6 +6,7 @@
   "title_key": "lesson-swing-eighths-title",
   "body_key": "lesson-swing-eighths-body",
   "widgets": [
+    {"type":"rhythm-pattern","steps":[{"label":"1","accent":true},{"label":"trip","rest":true},{"label":"let"},{"label":"2","accent":true},{"label":"trip","rest":true},{"label":"let"}]},
     { "type": "metronome", "bpm": 112, "beats_per_bar": 4, "feel": "shuffle" }
   ],
   "chart": "song/chart.harpchart",

@@ -1,7 +1,10 @@
-lesson-ii-v-i-chord-tones-title = Notas del Acorde ii-V-I
+lesson-ii-v-i-chord-tones-title = Notas del acorde en el ii–V–I
 lesson-ii-v-i-chord-tones-body =
-    La cadencia central del vocabulario del jazz: un acorde ii menor con séptima, un acorde V dominante con séptima, y un acorde I mayor con séptima, cada uno arpegiado por turno — Dm7, luego G7, luego Cmaj7.
-    Dos de estas notas necesitan los doblados de un tono entero de la lección de doblados profundos (2 aspirado doblado para Fa, 3 aspirado doblado para La) — los mismos doblados que ya usaste en la escala mayor, ahora aplicados para dibujar un acorde en vez de una escala.
-    Fíjate en cómo cada arpegio tiene su propio carácter: Dm7 suena en suspenso, G7 tira hacia la resolución, y Cmaj7 finalmente llega a casa — ese tirón es el punto central de esta cadencia.
-    Esta es la columna vertebral armónica bajo una enorme cantidad del repertorio de jazz; en cuanto tengas estas tres formas bajo tus dedos, empezarás a escuchar este mismo movimiento ii-V-I en todas partes.
-    Tócalo despacio al principio, enfocándote en caer limpio en cada nota del acorde en vez de apresurarte por los cambios.
+    Toca Dm7 nota a nota. Aspira -1, haz un bend de un tono en -2'' y -3'' y sopla +4.
+    En una armónica en C (do) oirás re, fa, la y do. Mantén cada nota tres segundos y medio y descansa medio segundo.
+
+    Para G7, sopla +3 y aspira -3, -4 y -5. Toca las tres notas aspiradas sin bend.
+    Escucha la última nota. Intenta cantar la que esperas oír después.
+
+    Para Cmaj7, sopla +4, +5 y +6 y luego aspira -7. Siente el reposo al llegar a la primera nota de este acorde.
+    Inicia el ejercicio para unir los acordes. En do, Dm7, G7 y Cmaj7 son los acordes ii, V y I.

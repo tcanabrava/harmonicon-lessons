@@ -1,7 +1,10 @@
 lesson-swing-eighths-title = Swing Eighths
 lesson-swing-eighths-body =
-    Welcome to the jazz unit. Same swung long-short eighth-note feel as shuffle-feel, but the timing window is tighter — jazz swing rewards precision, not just the right notes.
-    Two note pairs this time instead of one: 4 blow/4 draw, then 5 blow/5 draw, alternating. Keep the same long-short bounce on each pair as you switch between them.
-    If shuffle-feel felt comfortable, this should feel familiar but demand more — listen closely for whether you're landing right on the swung beat or just close to it.
-    This tighter feel for timing carries through the rest of this unit; the ii-V-I and jazz-blues lessons that follow assume you can already swing eighth notes cleanly.
-    Take it slow before speeding up — a clean swing at a modest tempo beats a sloppy one at a fast one.
+    Start the metronome. Say “1 trip let, 2 trip let” in even syllables. Tap on the number and on “let”.
+    Listen to the two gaps between taps. The long one lasts twice as long as the short one.
+
+    Stay on hole 4. Blow +4 on the number, hold through “trip” and draw a short -4 on “let”.
+    Play the strip twice. That makes four long–short pairs in the first bar.
+
+    Move to hole 5 for the second bar. Blow +5 and draw -5, four pairs at the same pace.
+    Try both bars together. Slow the metronome down if you lose the bounce when you change holes.

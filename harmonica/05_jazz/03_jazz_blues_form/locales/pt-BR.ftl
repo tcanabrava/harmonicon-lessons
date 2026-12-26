@@ -1,7 +1,10 @@
-lesson-jazz-blues-form-title = A Forma do Blues de Jazz
+lesson-jazz-blues-form-title = A estrutura do blues de jazz
 lesson-jazz-blues-form-body =
-    Mesma Jam Session aberta das outras lições de improvisação, mas a progressão de base agora é o blues de jazz completo — a forma padrão de 12 compassos com uma volta ii-V-I de verdade construída nos últimos compassos.
-    O compasso 8 substitui por uma dominante secundária, depois os compassos 9 e 10 percorrem o próprio ii-V que você acabou de aprender na lição anterior, resolvendo pro I antes da volta final em V.
-    Isso é julgado do mesmo jeito que a improvisação sobre notas do acorde: caia especificamente numa nota do acorde conforme as mudanças acontecem, não só em qualquer lugar da escala — mas agora as mudanças acontecem mais rápido e de um jeito menos previsível nessa volta.
-    O mapa de furos e a grade de 12 compassos continuam ao vivo e refletem a forma do blues de jazz em tempo real, então confie neles se você se perder de onde a volta começa.
-    Quando sentir que está pronto pra parar, abra o menu de pausa e aperte "Finalizar Lição" — o jogo soma quanto do que você tocou caiu numa nota do acorde.
+    Ligue o metrônomo. Conte quatro tempos por casa. Na gaita em C (dó), experimente -2 para G7 no compasso 1 e +4 para C7 no 2.
+    Siga a segunda linha até o compasso 8. Quando chegar E7, sopre +5.
+
+    Nos compassos 9, 10 e 11, experimente -6 para Am7, -4 para D7 e -2 para G7 em uma gaita em C.
+    É o ii–V–I em sol. Ouça como o D7 no compasso 12 leva de volta ao início.
+
+    Na sessão, olhe o acorde depois da seta. Comece uma nota na chegada de cada acorde. O dourado indica que a nota faz parte do acorde.
+    Tente atingir 40% em dourado. Pause e escolha “Concluir lição” para ver sua pontuação.

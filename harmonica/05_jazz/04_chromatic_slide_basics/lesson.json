@@ -6,6 +6,14 @@
   "track": "slide",
   "title_key": "lesson-chromatic-slide-basics-title",
   "body_key": "lesson-chromatic-slide-basics-body",
+  "widgets": [
+    {"type":"phrase-looper","steps":["+1","+1*","-1","-1*"],"bpm":60,"beats_per_step":4},
+    {"type":"phrase-looper","steps":["+2","-2","-2*"],"bpm":60,"beats_per_step":4},
+    {"type":"phrase-looper","steps":["+3","+3*","-3","-3*","-4","+4"],"bpm":60,"beats_per_step":4},
+    {"type":"phrase-looper","steps":["+4","-4","-3*","-3","+3*","+3"],"bpm":60,"beats_per_step":4},
+    {"type":"phrase-looper","steps":["-2*","-2","+2"],"bpm":60,"beats_per_step":4},
+    {"type":"phrase-looper","steps":["-1*","-1","+1*","+1"],"bpm":60,"beats_per_step":4}
+  ],
   "chart": "song/chart.harpchart",
   "prerequisites": [
     "swing-eighths"

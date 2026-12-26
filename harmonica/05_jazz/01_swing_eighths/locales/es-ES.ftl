@@ -1,7 +1,10 @@
-lesson-swing-eighths-title = Corcheas con Swing
+lesson-swing-eighths-title = Corcheas con swing
 lesson-swing-eighths-body =
-    Bienvenido a la unidad de jazz. Mismo balanceo de corcheas larga-corta que shuffle-feel, pero la ventana de tiempo es más ajustada — el swing de jazz premia la precisión, no solo las notas correctas.
-    Dos pares de notas esta vez en vez de uno: 4 soplado/4 aspirado, luego 5 soplado/5 aspirado, alternando. Mantén el mismo balanceo larga-corta en cada par al cambiar entre ellos.
-    Si shuffle-feel te resultó cómodo, esto debería sentirse familiar pero exigir más — escucha con atención si estás cayendo justo en el tiempo con swing o solo cerca de él.
-    Este sentido del tiempo más ajustado atraviesa el resto de esta unidad; las lecciones de ii-V-I y blues de jazz que siguen asumen que ya puedes swingar corcheas con limpieza.
-    Ve despacio antes de acelerar — un swing limpio a un tempo moderado vale más que uno descuidado a un tempo rápido.
+    Activa el metrónomo. Di «1 trip let, 2 trip let» con sílabas iguales. Da un toque en cada número y otro en «let».
+    Escucha los intervalos entre los toques. El largo dura el doble que el corto.
+
+    Quédate en el agujero 4. Sopla +4 en el número, mantén la nota durante «trip» y aspira un -4 corto en «let».
+    Recorre la fila dos veces. Así tocas cuatro pares de notas largas y cortas en el primer compás.
+
+    Pasa al agujero 5 para el segundo compás. Sopla +5 y aspira -5, cuatro pares al mismo ritmo.
+    Une los dos compases. Baja la velocidad del metrónomo si pierdes el swing al cambiar de agujero.

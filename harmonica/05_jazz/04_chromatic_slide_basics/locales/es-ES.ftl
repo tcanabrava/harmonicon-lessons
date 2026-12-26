@@ -1,7 +1,19 @@
-lesson-chromatic-slide-basics-title = Fundamentos del Slide Cromático
+lesson-chromatic-slide-basics-title = El botón de la armónica cromática
 lesson-chromatic-slide-basics-body =
-    Tu primera lección de armónica cromática: una escala cromática completa, un semitono a la vez, subiendo y bajando — usando el botón de slide para completar cada nota que el patrón de soplado/aspirado por sí solo se salta.
-    A diferencia de un doblado diatónico, el slide es mecánico, no de embocadura: pulsa el botón para una nota deslizada, suéltalo para una natural, y la altura cambia instantánea y precisamente.
-    Cerca de la mitad de este recorrido necesita el slide pulsado — fíjate en cómo siempre se usa para alcanzar la nota específica un semitono por encima de lo que ese agujero ya da sin pulsar nada.
-    Esta escala es a propósito solo técnica, no melodía — en cuanto pulsar el slide justo en la nota correcta te resulte automático, estarás listo para usarlo musicalmente, no solo mecánicamente.
-    Tómate tu tiempo para encajar el momento del slide con el inicio de la nota — un slide pulsado un poco tarde todavía se registra como la nota equivocada, sin el slide.
+    Usa una armónica cromática de 12 agujeros. El asterisco (*) indica que debes pulsar el botón. Sin asterisco, suéltalo.
+    En el agujero 1, sopla +1 y +1* y aspira -1 y -1*. Inicia la práctica y mira el botón de la derecha.
+
+    En el agujero 2, sopla +2, aspira -2 y pulsa el botón para -2*. Escucha cómo sube medio tono.
+    Cada casilla dura cuatro segundos. Toca tres segundos y medio y aprovecha la pausa para preparar el botón.
+
+    En el agujero 3, sopla +3 y +3* y aspira -3 y -3*. Suelta el botón, aspira -4 y sopla +4.
+    Has subido una octava. La última nota es la misma que al principio de la escala, pero más aguda.
+
+    Sopla +4 otra vez para empezar a bajar. Aspira -4 y pasa a la izquierda para -3* y -3. Sopla +3* y +3.
+    En el agujero 3, empieza cada par con el botón pulsado. Suéltalo para bajar la nota.
+
+    Quédate en el agujero 2 para estas tres notas. Aspira -2* y -2 y luego sopla +2.
+    Deja el botón suelto al pasar de aspirar a soplar. Escucha cómo bajas en tres pasos iguales.
+
+    De vuelta en el agujero 1, aspira -1* y -1 y luego sopla +1* y +1.
+    Inicia el ejercicio para unir las seis frases. Intenta acertar al menos cinco de las diez notas con asterisco desde el primer instante.

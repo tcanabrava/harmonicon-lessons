@@ -1,7 +1,10 @@
 lesson-jazz-blues-form-title = The Jazz Blues Form
 lesson-jazz-blues-form-body =
-    Same open Jam Session as the other improvisation lessons, but the backing progression is now the full jazz blues — the standard 12-bar form with a real ii-V-I turnaround built into the last few bars.
-    Bar 8 substitutes a secondary dominant, then bars 9 and 10 walk through the actual ii-V you just learned in the previous lesson, resolving to I before the final V turnaround.
-    This is judged the same way as chord-tone-improv: land specifically on chord tones as the changes move, not just anywhere in the scale — but now the changes move faster and less predictably through that turnaround.
-    The hole map and 12-bar grid both stay live and reflect the jazz-blues form in real time, so lean on them if you lose track of where the turnaround starts.
-    When you feel ready to stop, open the pause menu and press "Finish Lesson" — the game tallies how much of what you played landed on a chord tone.
+    Start the metronome. Count four beats per box. On a C harmonica, try -2 for G7 in bar 1 and +4 for C7 in bar 2.
+    Follow the second row to bar 8. When E7 arrives, blow +5.
+
+    In bars 9, 10 and 11, try -6 for Am7, -4 for D7 and -2 for G7 on a C harmonica.
+    That’s the ii–V–I in G. Listen for D7 in bar 12 to lead back to the start.
+
+    In the jam, watch the next chord beside the arrow. Start a note as each chord arrives. Gold means it fits that chord.
+    Aim for 40% gold. Pause and choose “Finish Lesson” to see your score.
