@@ -1,7 +1,10 @@
-lesson-chord-tone-improv-title = Improvisación Sobre Notas del Acorde
+lesson-chord-tone-improv-title = Improvisación con notas del acorde
 lesson-chord-tone-improv-body =
-    El ejercicio de improvisación te juzgaba por quedarte en la escala de blues. Este sube el listón: cae específicamente en una nota del acorde a medida que cada acorde cambia, no solo en cualquier lugar seguro de la escala.
-    Abre el mismo tipo de Jam Session abierta — el mapa de agujeros recolorea en dorado para una nota del acorde, verde para dentro de la escala, ámbar para fuera de ella — pero esta vez el dorado es el objetivo, no solo una sorpresa agradable.
-    Intenta anticipar el cambio un tiempo antes: sabe que el acorde IV está por llegar y ten tu nota objetivo lista antes de que llegue, en lugar de reaccionar después.
-    Sigue sin haber melodía fija — toca lo que quieras, solo haz que más notas caigan en dorado que en el ejercicio anterior.
-    Cuando sientas que estás listo para parar, abre el menú de pausa y pulsa "Finalizar Lección" para que el juego sume tu fracción de notas del acorde.
+    Prueba una nota en cada cambio de acorde. Con una armónica en C (do), empieza en -2 para G (sol). Mantén dos tiempos y escucha.
+    En la sesión, el dorado indica notas del acorde actual. Si usas otra tonalidad, sigue el dorado.
+
+    Cuenta cuatro tiempos por casilla. Con una armónica en C, sopla +4 para C en el compás 5 y aspira -4 para D en el 9.
+    Mira la siguiente casilla. Coloca los labios antes del cambio.
+
+    Inventa una frase corta. Empieza al menos el 40 % de las notas en dorado. Las verdes encajan en la escala, pero aquí solo cuentan las doradas.
+    Para ver tu puntuación, pausa y elige «Terminar lección».

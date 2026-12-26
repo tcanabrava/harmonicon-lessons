@@ -1,7 +1,10 @@
-lesson-quick-change-improv-title = Improvisación con Cambio Rápido
+lesson-quick-change-improv-title = Improvisación con cambio rápido
 lesson-quick-change-improv-body =
-    Misma jam abierta y la misma escala de blues que la lección de improvisación original, pero la progresión base cambia al "quick change" — el compás 2 pasa al acorde IV en vez de quedarse en el I.
-    Esto significa que el terreno armónico cambia bajo tus pies dos compases antes que en la forma estándar de 12 compases que ya conoces.
-    Nada cambia sobre qué notas "están en la escala" — esta lección se juzga igual que la lección de improvisación original — pero prestar atención a ese cambio de acorde más temprano afinará tu sentido de dónde estás en la forma.
-    Si te pierdes, la cuadrícula de 12 compases y el mapa de agujeros siguen en vivo y reflejan la forma quick change en tiempo real.
-    Cuando sientas que estás listo para parar, abre el menú de pausa y pulsa "Finalizar Lección" — se juzga igual que el ejercicio de improvisación original, adherencia a la escala contra la escala de blues.
+    Escucha el C (do) de la segunda casilla. Con una armónica en C, aspira -2 para G en el compás 1 y sopla +4 para C en el 2.
+    Cuenta cuatro tiempos por casilla. El primer cambio llega tras solo cuatro tiempos.
+
+    G vuelve en los compases 3 y 4. Con una armónica en C, prueba de nuevo -2. Haz una pausa antes de que vuelva C en el compás 5.
+    En la sesión, sigue los agujeros dorados para oír cada cambio.
+
+    Inventa una frase cada vez que vuelvas a la primera fila. Empieza al menos el 80 % de las notas en verde (escala) o dorado (acorde).
+    Pausa y elige «Terminar lección» para ver tu puntuación.

@@ -1,7 +1,10 @@
-lesson-question-answer-title = Pregunta y Respuesta
+lesson-question-answer-title = Pregunta y respuesta
 lesson-question-answer-body =
-    Esta lección no trata de lo que tocas — trata de lo que no tocas. Toca durante dos compases, luego para de verdad durante dos compases, alternando por toda la forma.
-    Dejar un silencio de verdad es la clave: una frase que recibe respuesta necesita espacio para la respuesta, y ese espacio solo existe si dejas de preguntar.
-    Es tentador seguir toqueteando durante el descanso — resístete. El mapa de agujeros y tus propios oídos saben la diferencia entre un descanso y una nota sostenida.
-    Esta es la misma Jam Session abierta de las demás lecciones de improvisación; toca las frases o escalas que te parezcan bien en tus dos compases, luego suelta la armónica de verdad.
-    Cuando sientas que estás listo para parar, abre el menú de pausa y pulsa "Finalizar Lección" — el juego juzga cuánto de lo que tocaste cayó fuera de esas ventanas de descanso.
+    Cada fila tiene cuatro compases. Toca en los dos primeros (▶) y guarda silencio en los dos últimos (—).
+    Activa el metrónomo. Cuenta cuatro tiempos por casilla, incluso en los silencios.
+
+    Pregunta con dos notas. Con una armónica en C (do), prueba -2 en el compás 1 y +4 en el 2.
+    Deja de tocar antes del compás 3. Escucha la respuesta del acompañamiento en los compases 3 y 4.
+
+    Toca en los compases 1–2, 5–6 y 9–10. Empieza al menos el 70 % de tus notas en esos seis compases. Guarda silencio en los demás.
+    Pausa y elige «Terminar lección» para ver tu resultado.

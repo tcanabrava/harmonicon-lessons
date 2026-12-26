@@ -1,7 +1,10 @@
 lesson-question-answer-title = Question and Answer
 lesson-question-answer-body =
-    This lesson isn't about what you play — it's about what you don't. Play for two bars, then actually stop for two bars, alternating through the whole form.
-    Leaving real silence is the point: a phrase that gets an answer needs room for the answer, and that room only exists if you stop asking.
-    It's tempting to keep noodling through the rest — resist it. The hole map and your own ears both know the difference between a rest and a held note.
-    This is the same open Jam Session as the other improvisation lessons; play whatever licks or scale runs feel right in your two bars, then genuinely let go of the harmonica.
-    When you feel ready to stop, open the pause menu and press "Finish Lesson" — the game judges how much of what you played landed outside those rest windows.
+    Each row here has four bars. Play in the first two (▶), then stay silent for the last two (—).
+    Start the metronome. Count four beats in each box, even while you rest.
+
+    Ask a question with two notes. On a C harmonica, try -2 in bar 1 and +4 in bar 2.
+    Let the sound stop before bar 3. Listen to the backing answer through bars 3 and 4.
+
+    In the jam, play in bars 1–2, 5–6 and 9–10. Leave the other bars silent. Aim to start at least 70% of your notes in the play bars.
+    Pause and choose “Finish Lesson” to check your timing.

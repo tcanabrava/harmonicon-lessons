@@ -1,7 +1,10 @@
 lesson-blues-scale-title = The Blues Scale
 lesson-blues-scale-body =
-    Seven notes, up and down: 2 draw, 3 draw bent, 4 blow, 4 draw bent, 4 draw, 5 draw, 6 blow.
-    This is the same 2nd-position blues scale every lick in this unit — and most blues harmonica playing — draws from.
-    You already have both bends from the deep-bends drill; this lesson is about stringing them into one shape you can play without thinking.
-    Play it slowly at first, listening for how the bent notes sit between the natural ones rather than replacing them.
-    Once this scale feels familiar under your fingers, everything else in this unit is just this same handful of notes rearranged.
+    Start on -2. Draw on hole 3 with a half-step bend (-3'), then blow +4.
+    Play slowly. Listen for three rising notes. Each mark after a hole number lowers the pitch by half a step.
+
+    Stay on hole 4. Draw with a bend (-4'), then relax your tongue to reach -4.
+    Keep drawing as you move to -5. Blow +6 at the top. That is the same note you started on, one octave higher.
+
+    Follow the boxes up the scale, then back down. Play +6 again before you come back down to -2.
+    At 60 beats per minute, each box lasts four seconds. Play for three and a half, then rest for half a second.

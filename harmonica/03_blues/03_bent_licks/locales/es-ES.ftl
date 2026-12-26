@@ -1,10 +1,13 @@
 lesson-widget-cry-release = Quejido y relajación
 lesson-widget-deep-cry = Quejido profundo
 lesson-widget-both-cries = Ambos quejidos
-lesson-bent-licks-title = Frases con Bend
+lesson-bent-licks-title = Frases de blues con bends
 lesson-bent-licks-body =
-    Ahora las frases encuentran su voz: tres frases construidas alrededor de los bends de 3 y 4 aspirado, las notas "lastimeras" de la escala de blues.
-    Cada una suena como demostración, luego espera a que la repitas — el mismo patrón de pregunta y respuesta de la lección anterior, pero cada frase se apoya en un bend.
-    Escucha la diferencia entre un bend limpio y uno tembloroso; un bend firme y sostenido es lo que da carácter a estas frases.
-    Si una frase se te resiste, vuelve al ejercicio de bends profundos unos minutos y regresa — normalmente el bend en sí, no la frase, es el punto difícil.
-    Estas son las mismas notas lastimeras que oirás en casi todo solo de armónica blues — acostúmbrate a ellas aquí y aparecerán en todas partes.
+    Aspira -3. Baja medio tono hasta -3' y deja que la nota vuelva a subir a -3.
+    Mantén los labios en el agujero 3. La primera y la última nota deben sonar igual.
+
+    Repite el movimiento en el agujero 4. Aspira -4, baja a -4' y suelta el bend para volver a -4.
+    Sigue aspirando suavemente. Mantén estable la nota central hasta que se ilumine la siguiente casilla.
+
+    Empieza con -2. Pasa a -3' y después a -4'. Los dos bends empiezan medio tono por debajo de la nota natural.
+    En el ejercicio, escucha cada llamada y repítela. Tómate tu tiempo para preparar cada bend.

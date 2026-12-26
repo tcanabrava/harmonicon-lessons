@@ -6,7 +6,10 @@
   "title_key": "lesson-licks-over-changes-title",
   "body_key": "lesson-licks-over-changes-body",
   "widgets": [
-    {"type":"phrase-looper","title_key":"lesson-widget-turnaround","steps":["+6","-5","-4","-3'","-2"],"bpm":80,"beats_per_step":0.8},
+    {"type":"phrase-looper","steps":["-2","-3'","+4"],"bpm":80,"beats_per_step":1.3333333333},
+    {"type":"phrase-looper","steps":["+4","+5","+6"],"bpm":80,"beats_per_step":1.3333333333},
+    {"type":"phrase-looper","steps":["-4","-5"],"bpm":80,"beats_per_step":2},
+    {"type":"phrase-looper","steps":["+6","-5","-4","-3'","-2"],"bpm":80,"beats_per_step":0.8},
     { "type": "twelve-bar-grid", "key": "G", "sync_group": "form" },
     { "type": "metronome", "bpm": 80, "beats_per_bar": 4, "feel": "straight", "sync_group": "form" }
   ],

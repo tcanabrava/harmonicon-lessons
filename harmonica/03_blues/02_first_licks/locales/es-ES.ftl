@@ -1,10 +1,13 @@
 lesson-widget-lick-1 = Frase 1
 lesson-widget-lick-2 = Frase 2
 lesson-widget-lick-3 = Frase 3
-lesson-first-licks-title = Primeras Frases
+lesson-first-licks-title = Tus primeras frases de blues
 lesson-first-licks-body =
-    Tres frases cortas, tres notas cada una, todas sacadas de la escala de blues que acabas de aprender — sin bends todavía.
-    Cada una suena como demostración, luego espera a que la repitas — exactamente igual que el ejercicio de pregunta y respuesta.
-    No son solo ejercicios — son frases reales de blues, del tipo que buscarás por instinto en cuanto las tengas bajo los dedos.
-    Tómate el tiempo que necesites en cada eco; el juego te espera, así que no hay prisa por llegar.
-    En cuanto puedas tocar las tres de memoria, prueba a mezclarlas en una jam session y ve cómo se sienten sobre los cambios.
+    Un lick es una frase musical corta. Prueba esta. Aspira -2, pasa a -3 y sopla +4.
+    Usa el botón de reproducción para practicar una casilla por pulso. En el ejercicio, escucha cada llamada antes de responder.
+
+    Empieza la segunda frase con +4. Sin mover los labios del agujero 4, aspira -4. Pasa a la derecha hasta -5.
+    Fíjate en cuándo cambia la dirección del aire. Intenta repetir las tres notas sin mirar las casillas.
+
+    Sopla +6 y muévete a la izquierda mientras aspiras -5 y -4. Escucha cómo baja la melodía.
+    Inicia el ejercicio. El juego toca las tres frases de una en una y espera tu respuesta después de cada una.

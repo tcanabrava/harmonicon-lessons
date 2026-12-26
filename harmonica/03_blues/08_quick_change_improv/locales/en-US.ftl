@@ -1,7 +1,10 @@
 lesson-quick-change-improv-title = Quick Change Improvisation
 lesson-quick-change-improv-body =
-    Same open Jam Session and the same blues scale as the original improvisation drill, but the backing progression switches to the quick change — bar 2 moves to the IV chord instead of staying on I.
-    That means the harmonic ground shifts under you a full two bars sooner than the standard 12-bar form you're used to.
-    Nothing about which notes are "in the scale" changes — this is still judged the same way as the original improvisation lesson — but listening for that earlier chord change will sharpen your sense of where you are in the form.
-    If you lose track, the 12-bar grid and hole map are both still live and reflect the quick-change form in real time.
-    When you feel ready to stop, open the pause menu and press "Finish Lesson" — judged the same way as the original improvisation drill, scale adherence against the blues scale.
+    Listen for C in the second box. On a C harmonica, draw -2 for G in bar 1 and blow +4 for C in bar 2.
+    Count four beats per box. The first change comes after just four beats.
+
+    G comes back in bars 3 and 4. On a C harmonica, try -2 again. Leave a little space before C returns in bar 5.
+    In the jam, follow the gold holes to hear each change.
+
+    Make up a new phrase each time the first row comes around. Start at least 80% of your notes on green (scale) or gold (chord).
+    Pause and choose “Finish Lesson” to see your score.

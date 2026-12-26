@@ -1,10 +1,13 @@
 lesson-widget-cry-release = Lamento e retorno
 lesson-widget-deep-cry = Lamento profundo
 lesson-widget-both-cries = Dois lamentos
-lesson-bent-licks-title = Frases Bendadas
+lesson-bent-licks-title = Frases de blues com bends
 lesson-bent-licks-body =
-    Agora as frases ganham voz: três frases construídas em torno dos bends de 3 e 4 sugado, as notas "choronas" da escala de blues.
-    Cada uma toca como demonstração, depois espera você repeti-la — o mesmo padrão de pergunta-e-resposta da lição anterior, mas cada frase se apoia num bend.
-    Preste atenção na diferença entre um bend limpo e um trêmulo; um bend firme e sustentado é o que dá caráter a essas frases.
-    Se uma frase parecer fora de alcance, volte pro exercício de bends profundos por alguns minutos e retorne — geralmente o bend em si, não a frase, é o ponto difícil.
-    Essas são as mesmas notas choronas que você vai ouvir em quase todo solo de gaita blues — fique confortável com elas aqui e elas vão aparecer em todo lugar.
+    Aspire -3. Desça meio tom até -3' e deixe a nota subir de volta a -3.
+    Mantenha os lábios no furo 3. A primeira e a última nota devem soar iguais.
+
+    Repita o movimento no furo 4. Aspire -4, desça até -4' e solte o bend para voltar a -4.
+    Continue aspirando de leve. Mantenha a nota do meio estável até o próximo bloco acender.
+
+    Comece com -2. Passe para -3' e depois para -4'. Os dois bends já começam meio tom abaixo da nota natural.
+    No exercício, ouça cada chamada e repita. Prepare cada bend com calma.
