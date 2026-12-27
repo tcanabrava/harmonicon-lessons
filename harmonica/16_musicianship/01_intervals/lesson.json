@@ -1,2 +1,9 @@
 {
-  "instrument": "harmonica","id":"intervals","unit":"musicianship","optional":true,"track":"theory","title_key":"lesson-intervals-title","body_key":"lesson-intervals-body","chart":"song/chart.harpchart","prerequisites":["major-scale"],"pass_criteria":{"type":"accuracy","threshold":0.65}}
+  "instrument": "harmonica","id":"intervals","unit":"musicianship","optional":true,"track":"theory","title_key":"lesson-intervals-title","body_key":"lesson-intervals-body","chart":"song/chart.harpchart","widgets":[
+    {"type":"phrase-looper","steps":["+4","-4"],"bpm":60,"beats_per_step":1},
+    {"type":"phrase-looper","steps":["+4","+5"],"bpm":60,"beats_per_step":1},
+    {"type":"phrase-looper","steps":["+4","-5"],"bpm":60,"beats_per_step":1},
+    {"type":"phrase-looper","steps":["+4","+6"],"bpm":60,"beats_per_step":1},
+    {"type":"phrase-looper","steps":["+4","+7"],"bpm":60,"beats_per_step":1}
+  ],
+  "prerequisites":["major-scale"],"pass_criteria":{"type":"accuracy","threshold":0.65}}
