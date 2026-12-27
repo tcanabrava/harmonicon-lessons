@@ -1,2 +1,5 @@
 {
-  "instrument": "harmonica","id":"tongue-pull","unit":"tongue-block","optional":true,"track":"tongue","title_key":"lesson-tongue-pull-title","body_key":"lesson-tongue-pull-body","widgets":[{"type":"metronome","bpm":50,"tempo_steps":[40,50,60,70]}],"prerequisites":["tongue-slap"]}
+  "instrument": "harmonica","id":"tongue-pull","unit":"tongue-block","optional":true,"track":"tongue","title_key":"lesson-tongue-pull-title","body_key":"lesson-tongue-pull-body","widgets":[
+    {"type":"metronome","bpm":40,"tempo_steps":[50,60,70],"bars_per_step":4}
+  ],
+  "prerequisites":["tongue-slap"]}
