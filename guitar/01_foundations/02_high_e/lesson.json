@@ -15,6 +15,26 @@
   },
   "widgets": [
     {
+      "type": "rhythm-pattern",
+      "steps": [
+        {
+          "label": "1",
+          "accent": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3",
+          "rest": true
+        },
+        {
+          "label": "4",
+          "rest": true
+        }
+      ]
+    },
+    {
       "type": "metronome",
       "bpm": 60,
       "beats_per_bar": 4,

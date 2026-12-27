@@ -11,6 +11,7 @@
     "artist": "Harmonicon Lessons",
     "genre": "Exercise",
     "tempo_bpm": 60,
+    "feel": "straight",
     "key": "C",
     "time_signature": "4/4",
     "difficulty": "easy"

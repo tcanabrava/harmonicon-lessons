@@ -1,4 +1,13 @@
 lesson-guitar-setup-title = Cuerdas, trastes y dedos
 lesson-guitar-setup-body =
-    Objetivo: orientarte en una guitarra de seis cuerdas con afinación estándar y sin cejilla. De grave a agudo, las cuerdas al aire son E2–A2–D3–G3–B3–E4. La cuerda 1 es el mi agudo E4 y la 6 el mi grave E2. Harmonicon indica sonidos reales. Usa el afinador y consulta al profesor si hace falta.
-    Traste 0 significa cuerda al aire. Los dedos de la mano que pisa son índice 1, medio 2, anular 3 y meñique 4; no son números de cuerda. Busca una posición cómoda con apoyo y un movimiento de pulsación relajado. Marca como terminado después de comprobarlo; el micrófono no evalúa postura ni digitación.
+    Apoya la guitarra cómodamente. Busca la cuerda más fina. Es la cuerda 1, el mi agudo (E4).
+    Está arriba en el dibujo. La cuerda 6 es la más gruesa, el mi grave (E2).
+
+    Quita la cejilla si la usas. Comprueba la afinación estándar con el afinador.
+    De la cuerda más gruesa a la más fina, afina en E2, A2, D3, G3, B3, E4.
+
+    El traste 0 indica una cuerda al aire. Sin pisar ningún traste, pulsa suavemente la cuerda 1.
+    Más adelante, los dedos se numeran del 1 al 4, del índice al meñique. Las cuerdas conservan sus números.
+
+    ¿Puedes encontrar los dos mi y tocar solo la cuerda fina?
+    Revisa la posición de las manos. Cuando estés listo, elige Marcar como Hecha.
