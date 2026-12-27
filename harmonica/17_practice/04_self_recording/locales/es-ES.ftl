@@ -1,2 +1,10 @@
 lesson-self-recording-title = Auto-grabación
-lesson-self-recording-body = Graba una toma completa, escúchala sin el instrumento y apunta un problema de tiempo y otro de tono. Repite con un solo cambio concreto.
+lesson-self-recording-body =
+    Usa una grabadora que tengas a mano. Toca una frase corta sin parar.
+    Continúa aunque te equivoques para poder escuchar el ritmo.
+
+    Deja la armónica. Escucha una vez el ritmo y otra el sonido.
+    Anota una entrada adelantada o tardía y una nota poco clara.
+
+    Elige un cambio, como un ataque más suave. Vuelve a grabar la frase.
+    Compara el mismo punto de las dos tomas. Anota qué te ayudó.
