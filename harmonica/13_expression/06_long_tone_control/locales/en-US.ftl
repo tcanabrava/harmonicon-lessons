@@ -1,2 +1,10 @@
 lesson-long-tone-control-title = Long-tone control
-lesson-long-tone-control-body = Hold each note for its full written duration with a stable center. Begin comfortably, keep the shoulders loose, and leave enough air to finish without squeezing the final second.
+lesson-long-tone-control-body =
+    At 60 BPM each click is one second. Play +4 for six clicks.
+    Keep your shoulders loose. Leave a little air for the end.
+
+    Rest one click, then draw -4 for six. Keep the pitch steady.
+    If the note wavers, try a quieter start.
+
+    Move one hole right for +5 and -5. Hold each for six seconds.
+    In the drill, take one second between all four notes.

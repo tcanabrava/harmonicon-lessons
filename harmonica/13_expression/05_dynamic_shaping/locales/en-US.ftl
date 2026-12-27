@@ -1,2 +1,10 @@
 lesson-dynamic-shaping-title = Crescendo and diminuendo
-lesson-dynamic-shaping-body = Sustain one pitch while gradually growing from soft to strong, then reverse the shape without changing pitch. Current scoring cannot grade the loudness envelope honestly, so listen, record yourself, and mark this instruction complete after both shapes stay smooth.
+lesson-dynamic-shaping-body =
+    Use any key. Start +4 softly and grow louder over four clicks.
+    This is a crescendo. Keep the pitch steady and the sound comfortable.
+
+    Rest, then play +4 again. Fade evenly over four clicks.
+    This is a diminuendo. Let the last click be soft but clear.
+
+    Record both changes on +4. Listen for sudden jumps in volume.
+    Mark this done when both changes sound smooth.
