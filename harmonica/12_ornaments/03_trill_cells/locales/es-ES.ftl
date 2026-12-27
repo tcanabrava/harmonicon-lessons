@@ -1,2 +1,7 @@
 lesson-trill-cells-title = Células de trino
-lesson-trill-cells-body = Añade una alternancia breve con la nota vecina superior y vuelve limpiamente a la principal. Trata el adorno como parte medida de la frase.
+lesson-trill-cells-body =
+    Quédate en el agujero 5. Toca +5, -5, +5, -5 en un pulso.
+    Invierte el aire con suavidad. Alarga un poco la última aspiración.
+
+    Aprovecha la pausa para ir a la derecha. Toca +6, -6, +6, -6.
+    En el ejercicio, empieza el primer grupo en el pulso 1 y este en el 3.
