@@ -1,2 +1,7 @@
 lesson-find-tonic-title = Encontre a tônica
-lesson-find-tonic-body = Ouça qual nota faz cada frase parecer completa e resolva nela. Neste exercício com harmônica em Dó, o centro é um Dó soprado, mas encontre-o pelo som antes de usar o número do orifício.
+lesson-find-tonic-body =
+    Ouça três notas. Qual delas dá a sensação de que a frase terminou?
+    Essa nota de repouso é a tônica. Cantarole a nota antes de tocar.
+
+    Ao ver “Sua vez”, repita as três notas. Deixe a última soar.
+    Procure essa sensação de repouso nas três rodadas. A tônica pode soar uma oitava acima.

@@ -1,2 +1,7 @@
 lesson-find-tonic-title = Find the tonic
-lesson-find-tonic-body = Hear which note makes each phrase feel complete, then resolve to it. On this C-harmonica exercise, home is a C blow note, but find it from the sound before relying on the hole number.
+lesson-find-tonic-body =
+    Listen to three notes. Which one makes the phrase sound finished?
+    That resting point is the tonic, the note that feels like home. Hum it before you play.
+
+    At “Your turn”, echo all three notes. Let the last note ring.
+    Listen for that same feeling in all three rounds. The tonic can sound an octave higher.
