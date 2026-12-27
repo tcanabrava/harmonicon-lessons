@@ -1,10 +1,15 @@
+lesson-single-note-finish = Mantén la última nota 3 pulsos
+lesson-single-note-count = Toca 2 pulsos · Descansa 2
 lesson-single-note-title = Tocar una sola nota
 lesson-single-note-body =
-    Busca el agujero 4. El número te indica dónde colocar los labios.
-    Para +4, sopla suavemente por el agujero 4. Para -4, aspira por el mismo agujero.
+    En +4, el número indica el agujero 4. El signo más significa soplar.
+    Di «tu» para dar forma a los labios. Sopla +4 suavemente, descansa y repite.
 
-    Di «tu» y apoya la armónica en la parte blanda del interior de los labios. Relaja la mandíbula y levanta un poco la parte trasera de la armónica.
-    Prueba +4 otra vez. Si oyes dos notas, cierra un poco los labios y deja pasar menos aire.
+    Sigue en el agujero 4. El signo menos de -4 indica que debes aspirar.
+    Aspira suave en -4. Si oyes dos notas, junta un poco más los labios.
 
-    Prueba los agujeros 4, 5 y 6. Toca dos pulsos y descansa dos. Mantén la última nota tres pulsos.
-    Cuando empieces la lección, toca cada nota al llegar a la línea y mantenla hasta el final de la barra de color.
+    Pasa al agujero de la derecha. Sopla +5 y aspira -5.
+    Avanza otro agujero para +6 y -6. Pulsa ▶ y sigue el agujero iluminado.
+
+    Termina soplando +4, +5, +6. Sopla con suavidad.
+    La lección une los cuatro pasos. Toca cuando la barra llegue a la línea.

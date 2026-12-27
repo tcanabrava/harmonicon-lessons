@@ -1,10 +1,15 @@
+lesson-single-note-finish = Segure a última nota por 3 tempos
+lesson-single-note-count = Toque por 2 tempos · Descanse por 2
 lesson-single-note-title = Tocando uma nota só
 lesson-single-note-body =
-    Encontre o furo 4. O número indica onde colocar os lábios.
-    Para +4, sopre de leve pelo furo 4. Para -4, puxe o ar pelo mesmo furo. Esse movimento se chama aspirar.
+    Em +4, o número indica o furo 4. O sinal de mais quer dizer soprar.
+    Diga “tu” para posicionar os lábios. Sopre +4 de leve, descanse e repita.
 
-    Diga “tu” e apoie a gaita na parte macia de dentro dos lábios. Relaxe o queixo e levante um pouco a parte de trás da gaita.
-    Tente tocar +4 de novo. Se ouvir duas notas, feche um pouco mais os lábios e diminua o fluxo de ar.
+    Fique no furo 4. O sinal de menos em -4 indica que você deve aspirar.
+    Puxe o ar de leve em -4. Se ouvir duas notas, aproxime mais os lábios.
 
-    Experimente os furos 4, 5 e 6. Toque por dois tempos e descanse por dois. Segure a última nota por três tempos.
-    Ao iniciar a lição, toque cada nota quando ela chegar à linha e segure até o fim da barra colorida.
+    Vá um furo à direita. Sopre +5 e aspire -5.
+    Avance mais um furo para +6 e -6. Aperte ▶ e acompanhe o furo iluminado.
+
+    Termine soprando +4, +5, +6. Sopre de leve.
+    A lição junta os quatro passos. Toque quando a barra chegar à linha.

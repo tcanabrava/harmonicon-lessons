@@ -1,10 +1,15 @@
+lesson-single-note-finish = Hold the last note for 3 beats
+lesson-single-note-count = Play for 2 beats · Rest for 2
 lesson-single-note-title = Playing a Single Note
 lesson-single-note-body =
-    Find hole 4. The number tells you where to put your lips.
-    For +4, blow gently out through hole 4. For -4, breathe in through the same hole. This is called a draw.
+    Find hole 4. In +4, the number tells you where to play. Plus means blow out.
+    Say “too” to shape your lips. Blow a gentle +4, rest, then try again.
 
-    Say “too” and rest the harmonica against the soft inside of your lips. Relax your jaw and tilt the back up a little.
-    Try +4 again. If you hear two notes, make the opening a little smaller and slow your breath.
+    Stay on hole 4. The minus sign in -4 means draw air in.
+    Try a soft -4. If two notes sound, narrow the gap between your lips.
 
-    Try holes 4, 5 and 6. Play for two beats and rest for two. Hold the last note for three beats.
-    When you start the lesson, begin each note as it reaches the line. Hold it until the end of the bar of color.
+    Move one hole to the right. Blow +5 and draw -5.
+    Move right again for +6 and -6. Press ▶ to follow the highlighted hole.
+
+    Finish by blowing +4, +5, +6. Keep your breath gentle.
+    Start Lesson joins all four steps. Play when each bar of color reaches the line.
